@@ -1,0 +1,13 @@
+/**
+ * @name Gold and Black
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #f5c242; --brand-360: #f5c242; --brand-experiment: #f5c242;
+  --text-normal: #fff5d6; --header-primary: #ffffff;
+  --background-primary: #0e0c07; --background-secondary: #050403; --background-secondary-alt: #050403;
+  --background-tertiary: #050403; --background-floating: #1c180d;
+  --background-base-low: #0e0c07; --background-base-lower: #050403; --background-base-lowest: #050403;
+  --chat-background-default: #0e0c07; --channeltextarea-background: #1c180d;
+}

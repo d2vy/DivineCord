@@ -1,0 +1,13 @@
+/**
+ * @name Power
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff6a3d; --brand-360: #ff6a3d; --brand-experiment: #ff6a3d;
+  --text-normal: #fff0e8; --header-primary: #ffffff;
+  --background-primary: #240a10; --background-secondary: #140508; --background-secondary-alt: #140508;
+  --background-tertiary: #140508; --background-floating: #3b1119;
+  --background-base-low: #240a10; --background-base-lower: #140508; --background-base-lowest: #140508;
+  --chat-background-default: #240a10; --channeltextarea-background: #3b1119;
+}

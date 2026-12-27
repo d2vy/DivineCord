@@ -1,0 +1,17 @@
+/**
+ * @name Itachi Uchiha
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cf4b47; --brand-360: #cf4b47; --brand-experiment: #cf4b47;
+  --text-normal: #f7ebea; --header-primary: #ffffff;
+  --background-primary: #1c0e0ed8; --background-secondary: #110808e0; --background-secondary-alt: #110808e0;
+  --background-tertiary: #110808ea; --background-floating: #2d1919f0;
+  --background-base-low: #1c0e0ed8; --background-base-lower: #110808e0; --background-base-lowest: #110808ea;
+  --chat-background-default: #1c0e0ec8; --channeltextarea-background: #2d1919e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-039.jpg") !important;
+}

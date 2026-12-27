@@ -1,0 +1,17 @@
+/**
+ * @name Jujutsu Kaisen 2
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #445bcc; --brand-360: #445bcc; --brand-experiment: #445bcc;
+  --text-normal: #eaedf7; --header-primary: #ffffff;
+  --background-primary: #0e101cd8; --background-secondary: #080911e0; --background-secondary-alt: #080911e0;
+  --background-tertiary: #080911ea; --background-floating: #191c2df0;
+  --background-base-low: #0e101cd8; --background-base-lower: #080911e0; --background-base-lowest: #080911ea;
+  --chat-background-default: #0e101cc8; --channeltextarea-background: #191c2de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-044.jpg") !important;
+}

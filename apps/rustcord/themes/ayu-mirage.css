@@ -1,0 +1,13 @@
+/**
+ * @name Ayu Mirage
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffcc66; --brand-360: #ffcc66; --brand-experiment: #ffcc66;
+  --text-normal: #cbccc6; --header-primary: #ffffff;
+  --background-primary: #1f2430; --background-secondary: #171b24; --background-secondary-alt: #171b24;
+  --background-tertiary: #171b24; --background-floating: #2a3040;
+  --background-base-low: #1f2430; --background-base-lower: #171b24; --background-base-lowest: #171b24;
+  --chat-background-default: #1f2430; --channeltextarea-background: #2a3040;
+}

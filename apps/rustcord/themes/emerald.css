@@ -1,0 +1,13 @@
+/**
+ * @name Emerald
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2ee59d; --brand-360: #2ee59d; --brand-experiment: #2ee59d;
+  --text-normal: #e5fff4; --header-primary: #ffffff;
+  --background-primary: #08201a; --background-secondary: #04130d; --background-secondary-alt: #04130d;
+  --background-tertiary: #04130d; --background-floating: #0f3328;
+  --background-base-low: #08201a; --background-base-lower: #04130d; --background-base-lowest: #04130d;
+  --chat-background-default: #08201a; --channeltextarea-background: #0f3328;
+}

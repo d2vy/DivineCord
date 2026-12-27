@@ -1,0 +1,13 @@
+/**
+ * @name Blush
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #f48fb1; --brand-360: #f48fb1; --brand-experiment: #f48fb1;
+  --text-normal: #ffeef4; --header-primary: #ffffff;
+  --background-primary: #2a1620; --background-secondary: #1a0d12; --background-secondary-alt: #1a0d12;
+  --background-tertiary: #1a0d12; --background-floating: #432535;
+  --background-base-low: #2a1620; --background-base-lower: #1a0d12; --background-base-lowest: #1a0d12;
+  --chat-background-default: #2a1620; --channeltextarea-background: #432535;
+}

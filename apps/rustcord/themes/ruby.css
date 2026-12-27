@@ -1,0 +1,13 @@
+/**
+ * @name Ruby
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e0115f; --brand-360: #e0115f; --brand-experiment: #e0115f;
+  --text-normal: #ffe6ee; --header-primary: #ffffff;
+  --background-primary: #24060d; --background-secondary: #150307; --background-secondary-alt: #150307;
+  --background-tertiary: #150307; --background-floating: #3b0a16;
+  --background-base-low: #24060d; --background-base-lower: #150307; --background-base-lowest: #150307;
+  --chat-background-default: #24060d; --channeltextarea-background: #3b0a16;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Cobalt
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffc600; --brand-360: #ffc600; --brand-experiment: #ffc600;
+  --text-normal: #ffffff; --header-primary: #ffffff;
+  --background-primary: #002240; --background-secondary: #00111f; --background-secondary-alt: #00111f;
+  --background-tertiary: #00111f; --background-floating: #003766;
+  --background-base-low: #002240; --background-base-lower: #00111f; --background-base-lowest: #00111f;
+  --chat-background-default: #002240; --channeltextarea-background: #003766;
+}

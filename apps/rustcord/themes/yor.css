@@ -1,0 +1,13 @@
+/**
+ * @name Yor Forger
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #d4223a; --brand-360: #d4223a; --brand-experiment: #d4223a;
+  --text-normal: #fbe9ec; --header-primary: #ffffff;
+  --background-primary: #160709; --background-secondary: #0a0405; --background-secondary-alt: #0a0405;
+  --background-tertiary: #0a0405; --background-floating: #2a0c12;
+  --background-base-low: #160709; --background-base-lower: #0a0405; --background-base-lowest: #0a0405;
+  --chat-background-default: #160709; --channeltextarea-background: #2a0c12;
+}

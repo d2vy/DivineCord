@@ -1,0 +1,13 @@
+/**
+ * @name Storm
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7f95b5; --brand-360: #7f95b5; --brand-experiment: #7f95b5;
+  --text-normal: #e8edf5; --header-primary: #ffffff;
+  --background-primary: #151a22; --background-secondary: #0c0f14; --background-secondary-alt: #0c0f14;
+  --background-tertiary: #0c0f14; --background-floating: #222a36;
+  --background-base-low: #151a22; --background-base-lower: #0c0f14; --background-base-lowest: #0c0f14;
+  --chat-background-default: #151a22; --channeltextarea-background: #222a36;
+}

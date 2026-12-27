@@ -1,0 +1,13 @@
+/**
+ * @name Volcano
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff5722; --brand-360: #ff5722; --brand-experiment: #ff5722;
+  --text-normal: #ffe9e0; --header-primary: #ffffff;
+  --background-primary: #220b07; --background-secondary: #140604; --background-secondary-alt: #140604;
+  --background-tertiary: #140604; --background-floating: #38140c;
+  --background-base-low: #220b07; --background-base-lower: #140604; --background-base-lowest: #140604;
+  --chat-background-default: #220b07; --channeltextarea-background: #38140c;
+}

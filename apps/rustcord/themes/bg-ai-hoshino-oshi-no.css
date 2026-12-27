@@ -1,0 +1,17 @@
+/**
+ * @name Ai Hoshino Oshi No
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cc2895; --brand-360: #cc2895; --brand-experiment: #cc2895;
+  --text-normal: #f7eaf3; --header-primary: #ffffff;
+  --background-primary: #1c0e17d8; --background-secondary: #11080ee0; --background-secondary-alt: #11080ee0;
+  --background-tertiary: #11080eea; --background-floating: #2d1927f0;
+  --background-base-low: #1c0e17d8; --background-base-lower: #11080ee0; --background-base-lowest: #11080eea;
+  --chat-background-default: #1c0e17c8; --channeltextarea-background: #2d1927e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-002.jpg") !important;
+}

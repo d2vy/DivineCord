@@ -1,0 +1,17 @@
+/**
+ * @name Yuta Okkotsu Dark
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2bafd1; --brand-360: #2bafd1; --brand-experiment: #2bafd1;
+  --text-normal: #eaf4f7; --header-primary: #ffffff;
+  --background-primary: #0e191cd8; --background-secondary: #080f11e0; --background-secondary-alt: #080f11e0;
+  --background-tertiary: #080f11ea; --background-floating: #19292df0;
+  --background-base-low: #0e191cd8; --background-base-lower: #080f11e0; --background-base-lowest: #080f11ea;
+  --chat-background-default: #0e191cc8; --channeltextarea-background: #19292de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-100.jpg") !important;
+}

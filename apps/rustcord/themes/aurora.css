@@ -1,0 +1,13 @@
+/**
+ * @name Aurora
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #4de3c1; --brand-360: #4de3c1; --brand-experiment: #4de3c1;
+  --text-normal: #e6fff8; --header-primary: #ffffff;
+  --background-primary: #0c1f2b; --background-secondary: #07131a; --background-secondary-alt: #07131a;
+  --background-tertiary: #07131a; --background-floating: #123344;
+  --background-base-low: #0c1f2b; --background-base-lower: #07131a; --background-base-lowest: #07131a;
+  --chat-background-default: #0c1f2b; --channeltextarea-background: #123344;
+}

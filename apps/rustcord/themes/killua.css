@@ -1,0 +1,13 @@
+/**
+ * @name Killua
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b8d8ff; --brand-360: #b8d8ff; --brand-experiment: #b8d8ff;
+  --text-normal: #f2f8ff; --header-primary: #ffffff;
+  --background-primary: #121a2b; --background-secondary: #0a0e18; --background-secondary-alt: #0a0e18;
+  --background-tertiary: #0a0e18; --background-floating: #1e2c47;
+  --background-base-low: #121a2b; --background-base-lower: #0a0e18; --background-base-lowest: #0a0e18;
+  --chat-background-default: #121a2b; --channeltextarea-background: #1e2c47;
+}

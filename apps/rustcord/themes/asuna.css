@@ -1,0 +1,13 @@
+/**
+ * @name Asuna
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff9a7a; --brand-360: #ff9a7a; --brand-experiment: #ff9a7a;
+  --text-normal: #fff0ea; --header-primary: #ffffff;
+  --background-primary: #251212; --background-secondary: #160a0a; --background-secondary-alt: #160a0a;
+  --background-tertiary: #160a0a; --background-floating: #3b1c1c;
+  --background-base-low: #251212; --background-base-lower: #160a0a; --background-base-lowest: #160a0a;
+  --chat-background-default: #251212; --channeltextarea-background: #3b1c1c;
+}

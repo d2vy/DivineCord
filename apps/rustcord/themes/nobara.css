@@ -1,0 +1,13 @@
+/**
+ * @name Nobara
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff8a50; --brand-360: #ff8a50; --brand-experiment: #ff8a50;
+  --text-normal: #fff0e6; --header-primary: #ffffff;
+  --background-primary: #22110a; --background-secondary: #140a06; --background-secondary-alt: #140a06;
+  --background-tertiary: #140a06; --background-floating: #3a1c10;
+  --background-base-low: #22110a; --background-base-lower: #140a06; --background-base-lowest: #140a06;
+  --chat-background-default: #22110a; --channeltextarea-background: #3a1c10;
+}

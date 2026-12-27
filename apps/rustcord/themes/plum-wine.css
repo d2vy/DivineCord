@@ -1,0 +1,13 @@
+/**
+ * @name Plum Wine
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c2539d; --brand-360: #c2539d; --brand-experiment: #c2539d;
+  --text-normal: #fbe6f3; --header-primary: #ffffff;
+  --background-primary: #220e1c; --background-secondary: #150812; --background-secondary-alt: #150812;
+  --background-tertiary: #150812; --background-floating: #381830;
+  --background-base-low: #220e1c; --background-base-lower: #150812; --background-base-lowest: #150812;
+  --chat-background-default: #220e1c; --channeltextarea-background: #381830;
+}

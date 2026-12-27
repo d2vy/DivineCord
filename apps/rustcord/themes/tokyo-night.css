@@ -1,0 +1,13 @@
+/**
+ * @name Tokyo Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7aa2f7; --brand-360: #7aa2f7; --brand-experiment: #7aa2f7;
+  --text-normal: #c0caf5; --header-primary: #ffffff;
+  --background-primary: #1a1b26; --background-secondary: #16161e; --background-secondary-alt: #16161e;
+  --background-tertiary: #16161e; --background-floating: #24283b;
+  --background-base-low: #1a1b26; --background-base-lower: #16161e; --background-base-lowest: #16161e;
+  --chat-background-default: #1a1b26; --channeltextarea-background: #24283b;
+}

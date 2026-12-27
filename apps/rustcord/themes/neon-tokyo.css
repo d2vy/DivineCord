@@ -1,0 +1,13 @@
+/**
+ * @name Neon Tokyo
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #00f0ff; --brand-360: #00f0ff; --brand-experiment: #00f0ff;
+  --text-normal: #f2f8ff; --header-primary: #ffffff;
+  --background-primary: #100a22; --background-secondary: #07040f; --background-secondary-alt: #07040f;
+  --background-tertiary: #07040f; --background-floating: #1c1240;
+  --background-base-low: #100a22; --background-base-lower: #07040f; --background-base-lowest: #07040f;
+  --chat-background-default: #100a22; --channeltextarea-background: #1c1240;
+}

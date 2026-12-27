@@ -1,0 +1,13 @@
+/**
+ * @name Tanjiro
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2ecc71; --brand-360: #2ecc71; --brand-experiment: #2ecc71;
+  --text-normal: #e8fff2; --header-primary: #ffffff;
+  --background-primary: #0d1f18; --background-secondary: #07130f; --background-secondary-alt: #07130f;
+  --background-tertiary: #07130f; --background-floating: #143328;
+  --background-base-low: #0d1f18; --background-base-lower: #07130f; --background-base-lowest: #07130f;
+  --chat-background-default: #0d1f18; --channeltextarea-background: #143328;
+}

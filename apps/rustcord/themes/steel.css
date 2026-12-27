@@ -1,0 +1,13 @@
+/**
+ * @name Steel
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #8aa0b8; --brand-360: #8aa0b8; --brand-experiment: #8aa0b8;
+  --text-normal: #e9eef4; --header-primary: #ffffff;
+  --background-primary: #151a20; --background-secondary: #0c0f12; --background-secondary-alt: #0c0f12;
+  --background-tertiary: #0c0f12; --background-floating: #232b34;
+  --background-base-low: #151a20; --background-base-lower: #0c0f12; --background-base-lowest: #0c0f12;
+  --chat-background-default: #151a20; --channeltextarea-background: #232b34;
+}

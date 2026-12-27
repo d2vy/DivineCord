@@ -1,0 +1,13 @@
+/**
+ * @name Midnight Green
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #34d399; --brand-360: #34d399; --brand-experiment: #34d399;
+  --text-normal: #e1fff1; --header-primary: #ffffff;
+  --background-primary: #08201a; --background-secondary: #03100c; --background-secondary-alt: #03100c;
+  --background-tertiary: #03100c; --background-floating: #0e362b;
+  --background-base-low: #08201a; --background-base-lower: #03100c; --background-base-lowest: #03100c;
+  --chat-background-default: #08201a; --channeltextarea-background: #0e362b;
+}

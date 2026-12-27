@@ -1,37 +1,17 @@
-# Rust build files
 /target/
-
-# Build output
 /dist/
-/build/
 
-# Installer output
-*.msi
-*.exe
-*.pdb
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Logs
 *.log
-
-# Temporary files
 *.tmp
 *.bak
-*.swp
 
-# IDE and editor files
+.env
+.env.*
+
 .idea/
 .vscode/
-*.code-workspace
-
-# OS files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Rust backup files
-**/*.rs.bk
+*.pdb

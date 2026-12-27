@@ -1,0 +1,13 @@
+/**
+ * @name Neon Mint
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #00ffb3; --brand-360: #00ffb3; --brand-experiment: #00ffb3;
+  --text-normal: #e0fff5; --header-primary: #ffffff;
+  --background-primary: #082019; --background-secondary: #04120e; --background-secondary-alt: #04120e;
+  --background-tertiary: #04120e; --background-floating: #0f352a;
+  --background-base-low: #082019; --background-base-lower: #04120e; --background-base-lowest: #04120e;
+  --chat-background-default: #082019; --channeltextarea-background: #0f352a;
+}

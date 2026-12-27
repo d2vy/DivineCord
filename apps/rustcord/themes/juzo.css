@@ -1,0 +1,13 @@
+/**
+ * @name Juuzou Suzuya
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff2d55; --brand-360: #ff2d55; --brand-experiment: #ff2d55;
+  --text-normal: #f5f5f7; --header-primary: #ffffff;
+  --background-primary: #17171d; --background-secondary: #0c0c10; --background-secondary-alt: #0c0c10;
+  --background-tertiary: #0c0c10; --background-floating: #26262f;
+  --background-base-low: #17171d; --background-base-lower: #0c0c10; --background-base-lowest: #0c0c10;
+  --chat-background-default: #17171d; --channeltextarea-background: #26262f;
+}

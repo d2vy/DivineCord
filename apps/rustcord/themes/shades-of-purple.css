@@ -1,0 +1,13 @@
+/**
+ * @name Shades of Purple
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #fad000; --brand-360: #fad000; --brand-experiment: #fad000;
+  --text-normal: #ffffff; --header-primary: #ffffff;
+  --background-primary: #2d2b55; --background-secondary: #1e1e3f; --background-secondary-alt: #1e1e3f;
+  --background-tertiary: #1e1e3f; --background-floating: #3b3870;
+  --background-base-low: #2d2b55; --background-base-lower: #1e1e3f; --background-base-lowest: #1e1e3f;
+  --chat-background-default: #2d2b55; --channeltextarea-background: #3b3870;
+}

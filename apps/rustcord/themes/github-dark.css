@@ -1,0 +1,13 @@
+/**
+ * @name GitHub Dark
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #58a6ff; --brand-360: #58a6ff; --brand-experiment: #58a6ff;
+  --text-normal: #e6edf3; --header-primary: #ffffff;
+  --background-primary: #0d1117; --background-secondary: #010409; --background-secondary-alt: #010409;
+  --background-tertiary: #010409; --background-floating: #161b22;
+  --background-base-low: #0d1117; --background-base-lower: #010409; --background-base-lowest: #010409;
+  --chat-background-default: #0d1117; --channeltextarea-background: #161b22;
+}

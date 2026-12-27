@@ -1,0 +1,13 @@
+/**
+ * @name Dracula
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #bd93f9; --brand-360: #bd93f9; --brand-experiment: #bd93f9;
+  --text-normal: #f8f8f2; --header-primary: #ffffff;
+  --background-primary: #282a36; --background-secondary: #191a21; --background-secondary-alt: #191a21;
+  --background-tertiary: #191a21; --background-floating: #44475a;
+  --background-base-low: #282a36; --background-base-lower: #191a21; --background-base-lowest: #191a21;
+  --chat-background-default: #282a36; --channeltextarea-background: #44475a;
+}

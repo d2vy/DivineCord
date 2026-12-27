@@ -1,0 +1,13 @@
+/**
+ * @name Jungle
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #4ade80; --brand-360: #4ade80; --brand-experiment: #4ade80;
+  --text-normal: #e6fff0; --header-primary: #ffffff;
+  --background-primary: #0c1d12; --background-secondary: #06110a; --background-secondary-alt: #06110a;
+  --background-tertiary: #06110a; --background-floating: #14301e;
+  --background-base-low: #0c1d12; --background-base-lower: #06110a; --background-base-lowest: #06110a;
+  --chat-background-default: #0c1d12; --channeltextarea-background: #14301e;
+}

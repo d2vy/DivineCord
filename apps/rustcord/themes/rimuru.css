@@ -1,0 +1,13 @@
+/**
+ * @name Rimuru
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3cc7ff; --brand-360: #3cc7ff; --brand-experiment: #3cc7ff;
+  --text-normal: #e6f8ff; --header-primary: #ffffff;
+  --background-primary: #08212e; --background-secondary: #04131a; --background-secondary-alt: #04131a;
+  --background-tertiary: #04131a; --background-floating: #0f364a;
+  --background-base-low: #08212e; --background-base-lower: #04131a; --background-base-lowest: #04131a;
+  --chat-background-default: #08212e; --channeltextarea-background: #0f364a;
+}

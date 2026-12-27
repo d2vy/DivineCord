@@ -1,0 +1,13 @@
+/**
+ * @name Gon
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7ed321; --brand-360: #7ed321; --brand-experiment: #7ed321;
+  --text-normal: #eaffd9; --header-primary: #ffffff;
+  --background-primary: #0e2214; --background-secondary: #07140a; --background-secondary-alt: #07140a;
+  --background-tertiary: #07140a; --background-floating: #173820;
+  --background-base-low: #0e2214; --background-base-lower: #07140a; --background-base-lowest: #07140a;
+  --chat-background-default: #0e2214; --channeltextarea-background: #173820;
+}

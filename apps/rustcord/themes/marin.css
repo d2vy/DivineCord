@@ -1,0 +1,13 @@
+/**
+ * @name Marin
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff5fa2; --brand-360: #ff5fa2; --brand-experiment: #ff5fa2;
+  --text-normal: #fff0f7; --header-primary: #ffffff;
+  --background-primary: #2a1220; --background-secondary: #190a12; --background-secondary-alt: #190a12;
+  --background-tertiary: #190a12; --background-floating: #451c36;
+  --background-base-low: #2a1220; --background-base-lower: #190a12; --background-base-lowest: #190a12;
+  --chat-background-default: #2a1220; --channeltextarea-background: #451c36;
+}

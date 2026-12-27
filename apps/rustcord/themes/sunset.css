@@ -1,0 +1,13 @@
+/**
+ * @name Sunset
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7a45; --brand-360: #ff7a45; --brand-experiment: #ff7a45;
+  --text-normal: #fff1e8; --header-primary: #ffffff;
+  --background-primary: #2b1620; --background-secondary: #1a0f14; --background-secondary-alt: #1a0f14;
+  --background-tertiary: #1a0f14; --background-floating: #47212f;
+  --background-base-low: #2b1620; --background-base-lower: #1a0f14; --background-base-lowest: #1a0f14;
+  --chat-background-default: #2b1620; --channeltextarea-background: #47212f;
+}

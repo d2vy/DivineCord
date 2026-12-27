@@ -1,0 +1,13 @@
+/**
+ * @name Naruto
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff8a00; --brand-360: #ff8a00; --brand-experiment: #ff8a00;
+  --text-normal: #fff3e0; --header-primary: #ffffff;
+  --background-primary: #111a33; --background-secondary: #0a0f1f; --background-secondary-alt: #0a0f1f;
+  --background-tertiary: #0a0f1f; --background-floating: #1b2a52;
+  --background-base-low: #111a33; --background-base-lower: #0a0f1f; --background-base-lowest: #0a0f1f;
+  --chat-background-default: #111a33; --channeltextarea-background: #1b2a52;
+}

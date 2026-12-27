@@ -1,0 +1,13 @@
+/**
+ * @name Sand
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #d4b483; --brand-360: #d4b483; --brand-experiment: #d4b483;
+  --text-normal: #f7efdf; --header-primary: #ffffff;
+  --background-primary: #211c10; --background-secondary: #14110a; --background-secondary-alt: #14110a;
+  --background-tertiary: #14110a; --background-floating: #352d19;
+  --background-base-low: #211c10; --background-base-lower: #14110a; --background-base-lowest: #14110a;
+  --chat-background-default: #211c10; --channeltextarea-background: #352d19;
+}

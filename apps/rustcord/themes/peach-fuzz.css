@@ -1,0 +1,13 @@
+/**
+ * @name Peach Fuzz
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffbe98; --brand-360: #ffbe98; --brand-experiment: #ffbe98;
+  --text-normal: #fff2ea; --header-primary: #ffffff;
+  --background-primary: #2a1913; --background-secondary: #1a0f0b; --background-secondary-alt: #1a0f0b;
+  --background-tertiary: #1a0f0b; --background-floating: #422920;
+  --background-base-low: #2a1913; --background-base-lower: #1a0f0b; --background-base-lowest: #1a0f0b;
+  --chat-background-default: #2a1913; --channeltextarea-background: #422920;
+}

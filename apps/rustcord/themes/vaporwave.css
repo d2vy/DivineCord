@@ -1,0 +1,13 @@
+/**
+ * @name Vaporwave
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff71ce; --brand-360: #ff71ce; --brand-experiment: #ff71ce;
+  --text-normal: #f6e9ff; --header-primary: #ffffff;
+  --background-primary: #221036; --background-secondary: #150a22; --background-secondary-alt: #150a22;
+  --background-tertiary: #150a22; --background-floating: #38195a;
+  --background-base-low: #221036; --background-base-lower: #150a22; --background-base-lowest: #150a22;
+  --chat-background-default: #221036; --channeltextarea-background: #38195a;
+}

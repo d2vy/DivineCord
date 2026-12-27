@@ -1,0 +1,13 @@
+/**
+ * @name Shinobu
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b57bff; --brand-360: #b57bff; --brand-experiment: #b57bff;
+  --text-normal: #f3e8ff; --header-primary: #ffffff;
+  --background-primary: #1f1030; --background-secondary: #140a1f; --background-secondary-alt: #140a1f;
+  --background-tertiary: #140a1f; --background-floating: #341a52;
+  --background-base-low: #1f1030; --background-base-lower: #140a1f; --background-base-lowest: #140a1f;
+  --chat-background-default: #1f1030; --channeltextarea-background: #341a52;
+}

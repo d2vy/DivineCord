@@ -1,0 +1,13 @@
+/**
+ * @name Sapphire
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2f80ff; --brand-360: #2f80ff; --brand-experiment: #2f80ff;
+  --text-normal: #e8f1ff; --header-primary: #ffffff;
+  --background-primary: #071530; --background-secondary: #030a1a; --background-secondary-alt: #030a1a;
+  --background-tertiary: #030a1a; --background-floating: #0d2757;
+  --background-base-low: #071530; --background-base-lower: #030a1a; --background-base-lowest: #030a1a;
+  --chat-background-default: #071530; --channeltextarea-background: #0d2757;
+}

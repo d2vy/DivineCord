@@ -1,0 +1,13 @@
+/**
+ * @name Horizon
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e95678; --brand-360: #e95678; --brand-experiment: #e95678;
+  --text-normal: #d5d8da; --header-primary: #ffffff;
+  --background-primary: #1c1e26; --background-secondary: #16161c; --background-secondary-alt: #16161c;
+  --background-tertiary: #16161c; --background-floating: #2e303e;
+  --background-base-low: #1c1e26; --background-base-lower: #16161c; --background-base-lowest: #16161c;
+  --chat-background-default: #1c1e26; --channeltextarea-background: #2e303e;
+}

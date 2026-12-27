@@ -1,0 +1,13 @@
+/**
+ * @name Rengoku
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7a1a; --brand-360: #ff7a1a; --brand-experiment: #ff7a1a;
+  --text-normal: #fff0e0; --header-primary: #ffffff;
+  --background-primary: #261008; --background-secondary: #170a05; --background-secondary-alt: #170a05;
+  --background-tertiary: #170a05; --background-floating: #3d190c;
+  --background-base-low: #261008; --background-base-lower: #170a05; --background-base-lowest: #170a05;
+  --chat-background-default: #261008; --channeltextarea-background: #3d190c;
+}

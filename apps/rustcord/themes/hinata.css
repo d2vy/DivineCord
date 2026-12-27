@@ -1,0 +1,13 @@
+/**
+ * @name Hinata
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b9a7ff; --brand-360: #b9a7ff; --brand-experiment: #b9a7ff;
+  --text-normal: #f0ecff; --header-primary: #ffffff;
+  --background-primary: #181330; --background-secondary: #0e0b1a; --background-secondary-alt: #0e0b1a;
+  --background-tertiary: #0e0b1a; --background-floating: #281f52;
+  --background-base-low: #181330; --background-base-lower: #0e0b1a; --background-base-lowest: #0e0b1a;
+  --chat-background-default: #181330; --channeltextarea-background: #281f52;
+}

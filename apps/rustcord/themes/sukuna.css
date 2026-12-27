@@ -1,0 +1,13 @@
+/**
+ * @name Sukuna
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff1f3d; --brand-360: #ff1f3d; --brand-experiment: #ff1f3d;
+  --text-normal: #ffe6ea; --header-primary: #ffffff;
+  --background-primary: #170709; --background-secondary: #0a0405; --background-secondary-alt: #0a0405;
+  --background-tertiary: #0a0405; --background-floating: #2a0c10;
+  --background-base-low: #170709; --background-base-lower: #0a0405; --background-base-lowest: #0a0405;
+  --chat-background-default: #170709; --channeltextarea-background: #2a0c10;
+}

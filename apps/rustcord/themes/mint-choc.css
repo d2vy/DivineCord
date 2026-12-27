@@ -1,0 +1,13 @@
+/**
+ * @name Mint Chocolate
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #6ee7b7; --brand-360: #6ee7b7; --brand-experiment: #6ee7b7;
+  --text-normal: #e8fff4; --header-primary: #ffffff;
+  --background-primary: #1e130e; --background-secondary: #120b08; --background-secondary-alt: #120b08;
+  --background-tertiary: #120b08; --background-floating: #33211a;
+  --background-base-low: #1e130e; --background-base-lower: #120b08; --background-base-lowest: #120b08;
+  --chat-background-default: #1e130e; --channeltextarea-background: #33211a;
+}

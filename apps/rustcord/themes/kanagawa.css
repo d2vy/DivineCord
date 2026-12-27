@@ -1,0 +1,13 @@
+/**
+ * @name Kanagawa
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #957fb8; --brand-360: #957fb8; --brand-experiment: #957fb8;
+  --text-normal: #dcd7ba; --header-primary: #ffffff;
+  --background-primary: #1f1f28; --background-secondary: #16161d; --background-secondary-alt: #16161d;
+  --background-tertiary: #16161d; --background-floating: #2a2a37;
+  --background-base-low: #1f1f28; --background-base-lower: #16161d; --background-base-lowest: #16161d;
+  --chat-background-default: #1f1f28; --channeltextarea-background: #2a2a37;
+}

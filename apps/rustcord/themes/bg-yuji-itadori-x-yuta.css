@@ -1,0 +1,17 @@
+/**
+ * @name Yuji Itadori X Yuta
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cc4f38; --brand-360: #cc4f38; --brand-experiment: #cc4f38;
+  --text-normal: #f7ecea; --header-primary: #ffffff;
+  --background-primary: #1c100ed8; --background-secondary: #110908e0; --background-secondary-alt: #110908e0;
+  --background-tertiary: #110908ea; --background-floating: #2d1c19f0;
+  --background-base-low: #1c100ed8; --background-base-lower: #110908e0; --background-base-lowest: #110908ea;
+  --chat-background-default: #1c100ec8; --channeltextarea-background: #2d1c19e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-099.jpg") !important;
+}

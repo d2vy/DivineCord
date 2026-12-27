@@ -1,0 +1,17 @@
+/**
+ * @name Chika Fujiwara
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cc7093; --brand-360: #cc7093; --brand-experiment: #cc7093;
+  --text-normal: #f7eaef; --header-primary: #ffffff;
+  --background-primary: #1c0e13d8; --background-secondary: #11080be0; --background-secondary-alt: #11080be0;
+  --background-tertiary: #11080bea; --background-floating: #2d1921f0;
+  --background-base-low: #1c0e13d8; --background-base-lower: #11080be0; --background-base-lowest: #11080bea;
+  --chat-background-default: #1c0e13c8; --channeltextarea-background: #2d1921e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-019.jpg") !important;
+}

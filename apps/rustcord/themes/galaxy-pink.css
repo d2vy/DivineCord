@@ -1,0 +1,13 @@
+/**
+ * @name Galaxy Pink
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff4fd8; --brand-360: #ff4fd8; --brand-experiment: #ff4fd8;
+  --text-normal: #ffe8fb; --header-primary: #ffffff;
+  --background-primary: #190826; --background-secondary: #0d0414; --background-secondary-alt: #0d0414;
+  --background-tertiary: #0d0414; --background-floating: #2e0f45;
+  --background-base-low: #190826; --background-base-lower: #0d0414; --background-base-lowest: #0d0414;
+  --chat-background-default: #190826; --channeltextarea-background: #2e0f45;
+}

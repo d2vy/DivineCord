@@ -1,0 +1,13 @@
+/**
+ * @name Zenitsu
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffd500; --brand-360: #ffd500; --brand-experiment: #ffd500;
+  --text-normal: #fff9db; --header-primary: #ffffff;
+  --background-primary: #241d0a; --background-secondary: #15120a; --background-secondary-alt: #15120a;
+  --background-tertiary: #15120a; --background-floating: #3a2f0d;
+  --background-base-low: #241d0a; --background-base-lower: #15120a; --background-base-lowest: #15120a;
+  --chat-background-default: #241d0a; --channeltextarea-background: #3a2f0d;
+}

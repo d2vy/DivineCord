@@ -1,0 +1,13 @@
+/**
+ * @name Catppuccin Frappé
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ca9ee6; --brand-360: #ca9ee6; --brand-experiment: #ca9ee6;
+  --text-normal: #c6d0f5; --header-primary: #ffffff;
+  --background-primary: #303446; --background-secondary: #232634; --background-secondary-alt: #232634;
+  --background-tertiary: #232634; --background-floating: #414559;
+  --background-base-low: #303446; --background-base-lower: #232634; --background-base-lowest: #232634;
+  --chat-background-default: #303446; --channeltextarea-background: #414559;
+}

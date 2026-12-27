@@ -1,0 +1,13 @@
+/**
+ * @name Teal Wave
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #14b8a6; --brand-360: #14b8a6; --brand-experiment: #14b8a6;
+  --text-normal: #e0fffb; --header-primary: #ffffff;
+  --background-primary: #082222; --background-secondary: #041414; --background-secondary-alt: #041414;
+  --background-tertiary: #041414; --background-floating: #0e3636;
+  --background-base-low: #082222; --background-base-lower: #041414; --background-base-lowest: #041414;
+  --chat-background-default: #082222; --channeltextarea-background: #0e3636;
+}

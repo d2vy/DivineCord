@@ -1,0 +1,13 @@
+/**
+ * @name Ember
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff6b2c; --brand-360: #ff6b2c; --brand-experiment: #ff6b2c;
+  --text-normal: #ffeadb; --header-primary: #ffffff;
+  --background-primary: #220d05; --background-secondary: #140703; --background-secondary-alt: #140703;
+  --background-tertiary: #140703; --background-floating: #381608;
+  --background-base-low: #220d05; --background-base-lower: #140703; --background-base-lowest: #140703;
+  --chat-background-default: #220d05; --channeltextarea-background: #381608;
+}

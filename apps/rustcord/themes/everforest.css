@@ -1,0 +1,13 @@
+/**
+ * @name Everforest
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #a7c080; --brand-360: #a7c080; --brand-experiment: #a7c080;
+  --text-normal: #d3c6aa; --header-primary: #ffffff;
+  --background-primary: #2d353b; --background-secondary: #232a2e; --background-secondary-alt: #232a2e;
+  --background-tertiary: #232a2e; --background-floating: #343f44;
+  --background-base-low: #2d353b; --background-base-lower: #232a2e; --background-base-lowest: #232a2e;
+  --chat-background-default: #2d353b; --channeltextarea-background: #343f44;
+}

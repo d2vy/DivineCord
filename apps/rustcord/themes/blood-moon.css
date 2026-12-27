@@ -1,0 +1,13 @@
+/**
+ * @name Blood Moon
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff3b3b; --brand-360: #ff3b3b; --brand-experiment: #ff3b3b;
+  --text-normal: #ffe6e6; --header-primary: #ffffff;
+  --background-primary: #150508; --background-secondary: #0a0204; --background-secondary-alt: #0a0204;
+  --background-tertiary: #0a0204; --background-floating: #280a10;
+  --background-base-low: #150508; --background-base-lower: #0a0204; --background-base-lowest: #0a0204;
+  --chat-background-default: #150508; --channeltextarea-background: #280a10;
+}

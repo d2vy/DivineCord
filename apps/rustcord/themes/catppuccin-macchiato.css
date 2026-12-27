@@ -1,0 +1,13 @@
+/**
+ * @name Catppuccin Macchiato
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c6a0f6; --brand-360: #c6a0f6; --brand-experiment: #c6a0f6;
+  --text-normal: #cad3f5; --header-primary: #ffffff;
+  --background-primary: #24273a; --background-secondary: #181926; --background-secondary-alt: #181926;
+  --background-tertiary: #181926; --background-floating: #363a4f;
+  --background-base-low: #24273a; --background-base-lower: #181926; --background-base-lowest: #181926;
+  --chat-background-default: #24273a; --channeltextarea-background: #363a4f;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Coral Reef
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7f6e; --brand-360: #ff7f6e; --brand-experiment: #ff7f6e;
+  --text-normal: #fff0ec; --header-primary: #ffffff;
+  --background-primary: #22100f; --background-secondary: #14080a; --background-secondary-alt: #14080a;
+  --background-tertiary: #14080a; --background-floating: #38201b;
+  --background-base-low: #22100f; --background-base-lower: #14080a; --background-base-lowest: #14080a;
+  --chat-background-default: #22100f; --channeltextarea-background: #38201b;
+}

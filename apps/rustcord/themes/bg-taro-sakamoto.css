@@ -1,0 +1,17 @@
+/**
+ * @name Taro Sakamoto
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e0d64b; --brand-360: #e0d64b; --brand-experiment: #e0d64b;
+  --text-normal: #f7f6ea; --header-primary: #ffffff;
+  --background-primary: #1c1b0ed8; --background-secondary: #111108e0; --background-secondary-alt: #111108e0;
+  --background-tertiary: #111108ea; --background-floating: #2d2c19f0;
+  --background-base-low: #1c1b0ed8; --background-base-lower: #111108e0; --background-base-lowest: #111108ea;
+  --chat-background-default: #1c1b0ec8; --channeltextarea-background: #2d2c19e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-091.jpg") !important;
+}

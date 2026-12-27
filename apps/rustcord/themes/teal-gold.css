@@ -1,0 +1,13 @@
+/**
+ * @name Teal Gold
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #f5c542; --brand-360: #f5c542; --brand-experiment: #f5c542;
+  --text-normal: #e0fffb; --header-primary: #ffffff;
+  --background-primary: #07201d; --background-secondary: #031210; --background-secondary-alt: #031210;
+  --background-tertiary: #031210; --background-floating: #0d3530;
+  --background-base-low: #07201d; --background-base-lower: #031210; --background-base-lowest: #031210;
+  --chat-background-default: #07201d; --channeltextarea-background: #0d3530;
+}

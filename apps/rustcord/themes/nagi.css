@@ -1,0 +1,13 @@
+/**
+ * @name Nagi · Blue Lock
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2f7bff; --brand-360: #2f7bff; --brand-experiment: #2f7bff;
+  --text-normal: #eaf2ff; --header-primary: #ffffff;
+  --background-primary: #0b1220; --background-secondary: #05080f; --background-secondary-alt: #05080f;
+  --background-tertiary: #05080f; --background-floating: #12213d;
+  --background-base-low: #0b1220; --background-base-lower: #05080f; --background-base-lowest: #05080f;
+  --chat-background-default: #0b1220; --channeltextarea-background: #12213d;
+}

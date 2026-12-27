@@ -1,0 +1,13 @@
+/**
+ * @name Tomorrow Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #81a2be; --brand-360: #81a2be; --brand-experiment: #81a2be;
+  --text-normal: #c5c8c6; --header-primary: #ffffff;
+  --background-primary: #232629; --background-secondary: #1d1f21; --background-secondary-alt: #1d1f21;
+  --background-tertiary: #1d1f21; --background-floating: #373b41;
+  --background-base-low: #232629; --background-base-lower: #1d1f21; --background-base-lowest: #1d1f21;
+  --chat-background-default: #232629; --channeltextarea-background: #373b41;
+}

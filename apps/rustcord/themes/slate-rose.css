@@ -1,0 +1,13 @@
+/**
+ * @name Slate Rose
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e57fa0; --brand-360: #e57fa0; --brand-experiment: #e57fa0;
+  --text-normal: #f6e9ef; --header-primary: #ffffff;
+  --background-primary: #1a1a21; --background-secondary: #101014; --background-secondary-alt: #101014;
+  --background-tertiary: #101014; --background-floating: #2a2a35;
+  --background-base-low: #1a1a21; --background-base-lower: #101014; --background-base-lowest: #101014;
+  --chat-background-default: #1a1a21; --channeltextarea-background: #2a2a35;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name AMOLED Black
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffffff; --brand-360: #ffffff; --brand-experiment: #ffffff;
+  --text-normal: #f2f2f2; --header-primary: #ffffff;
+  --background-primary: #050505; --background-secondary: #000000; --background-secondary-alt: #000000;
+  --background-tertiary: #000000; --background-floating: #111111;
+  --background-base-low: #050505; --background-base-lower: #000000; --background-base-lowest: #000000;
+  --chat-background-default: #050505; --channeltextarea-background: #111111;
+}

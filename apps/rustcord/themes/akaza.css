@@ -1,0 +1,13 @@
+/**
+ * @name Akaza
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7ab6; --brand-360: #ff7ab6; --brand-experiment: #ff7ab6;
+  --text-normal: #eaf0ff; --header-primary: #ffffff;
+  --background-primary: #0a1330; --background-secondary: #050a1a; --background-secondary-alt: #050a1a;
+  --background-tertiary: #050a1a; --background-floating: #122456;
+  --background-base-low: #0a1330; --background-base-lower: #050a1a; --background-base-lowest: #050a1a;
+  --chat-background-default: #0a1330; --channeltextarea-background: #122456;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Yami Sukehiro
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffc933; --brand-360: #ffc933; --brand-experiment: #ffc933;
+  --text-normal: #fff6d9; --header-primary: #ffffff;
+  --background-primary: #0f0f0f; --background-secondary: #060606; --background-secondary-alt: #060606;
+  --background-tertiary: #060606; --background-floating: #1c1c1c;
+  --background-base-low: #0f0f0f; --background-base-lower: #060606; --background-base-lowest: #060606;
+  --chat-background-default: #0f0f0f; --channeltextarea-background: #1c1c1c;
+}

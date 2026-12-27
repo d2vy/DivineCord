@@ -1,0 +1,13 @@
+/**
+ * @name Lelouch
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #a24bff; --brand-360: #a24bff; --brand-experiment: #a24bff;
+  --text-normal: #f1e6ff; --header-primary: #ffffff;
+  --background-primary: #170b24; --background-secondary: #0c0614; --background-secondary-alt: #0c0614;
+  --background-tertiary: #0c0614; --background-floating: #2a1244;
+  --background-base-low: #170b24; --background-base-lower: #0c0614; --background-base-lowest: #0c0614;
+  --chat-background-default: #170b24; --channeltextarea-background: #2a1244;
+}

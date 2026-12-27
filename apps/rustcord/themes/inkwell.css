@@ -1,0 +1,13 @@
+/**
+ * @name Inkwell
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7c7cff; --brand-360: #7c7cff; --brand-experiment: #7c7cff;
+  --text-normal: #e8e8ff; --header-primary: #ffffff;
+  --background-primary: #0d0d10; --background-secondary: #050505; --background-secondary-alt: #050505;
+  --background-tertiary: #050505; --background-floating: #1a1a20;
+  --background-base-low: #0d0d10; --background-base-lower: #050505; --background-base-lowest: #050505;
+  --chat-background-default: #0d0d10; --channeltextarea-background: #1a1a20;
+}

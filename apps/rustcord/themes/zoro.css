@@ -1,0 +1,13 @@
+/**
+ * @name Zoro
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3ddc84; --brand-360: #3ddc84; --brand-experiment: #3ddc84;
+  --text-normal: #e8fff0; --header-primary: #ffffff;
+  --background-primary: #0c1f12; --background-secondary: #06120a; --background-secondary-alt: #06120a;
+  --background-tertiary: #06120a; --background-floating: #14331f;
+  --background-base-low: #0c1f12; --background-base-lower: #06120a; --background-base-lowest: #06120a;
+  --chat-background-default: #0c1f12; --channeltextarea-background: #14331f;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Palenight
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c792ea; --brand-360: #c792ea; --brand-experiment: #c792ea;
+  --text-normal: #a6accd; --header-primary: #ffffff;
+  --background-primary: #292d3e; --background-secondary: #1b1e2b; --background-secondary-alt: #1b1e2b;
+  --background-tertiary: #1b1e2b; --background-floating: #32374d;
+  --background-base-low: #292d3e; --background-base-lower: #1b1e2b; --background-base-lowest: #1b1e2b;
+  --chat-background-default: #292d3e; --channeltextarea-background: #32374d;
+}

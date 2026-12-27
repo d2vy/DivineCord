@@ -1,0 +1,13 @@
+/**
+ * @name L
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e5e5e5; --brand-360: #e5e5e5; --brand-experiment: #e5e5e5;
+  --text-normal: #fafafa; --header-primary: #ffffff;
+  --background-primary: #171717; --background-secondary: #0d0d0d; --background-secondary-alt: #0d0d0d;
+  --background-tertiary: #0d0d0d; --background-floating: #262626;
+  --background-base-low: #171717; --background-base-lower: #0d0d0d; --background-base-lowest: #0d0d0d;
+  --chat-background-default: #171717; --channeltextarea-background: #262626;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Gojo · JJK
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #6ad7ff; --brand-360: #6ad7ff; --brand-experiment: #6ad7ff;
+  --text-normal: #eaf6ff; --header-primary: #ffffff;
+  --background-primary: #0a1030; --background-secondary: #040612; --background-secondary-alt: #040612;
+  --background-tertiary: #040612; --background-floating: #14226b;
+  --background-base-low: #0a1030; --background-base-lower: #040612; --background-base-lowest: #040612;
+  --chat-background-default: #0a1030; --channeltextarea-background: #14226b;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Midnight Blue
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #4d6bfe; --brand-360: #4d6bfe; --brand-experiment: #4d6bfe;
+  --text-normal: #e6eaff; --header-primary: #ffffff;
+  --background-primary: #060a1c; --background-secondary: #02040c; --background-secondary-alt: #02040c;
+  --background-tertiary: #02040c; --background-floating: #0d1536;
+  --background-base-low: #060a1c; --background-base-lower: #02040c; --background-base-lowest: #02040c;
+  --chat-background-default: #060a1c; --channeltextarea-background: #0d1536;
+}

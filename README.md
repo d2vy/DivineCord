@@ -1,150 +1,91 @@
-# ⚡ DivineCord
+# DivineCord
 
-\<h3 align="center">A modern Discord client built with Rust.\</h3>
+**A third-party Discord client built with Rust.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Rust-orange?logo=rust&logoColor=white](https://img.shields.io/badge/Language-Rust-orange?logo=rust\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GUI-egui-blue](https://img.shields.io/badge/GUI-egui-blue)" />   \<img src="[https://img.shields.io/badge/License-PolyForm%20Noncommercial-green](https://img.shields.io/badge/License-PolyForm%20Noncommercial-green)" />   \<img src="[https://img.shields.io/github/v/release/d2vy/DivineCord?label=Latest%20Release](https://img.shields.io/github/v/release/d2vy/DivineCord?label=Latest%20Release)" /> \</p>
+Created by **DivineLegendary**.
 
-\<p align="center">   \<b>Fast. Lightweight. Native.\</b> \</p>
+DivineCord is a desktop Discord client based on [RustCord](https://github.com/VRonGitHub/RustCord), with additional features, a native plugin system, and a customized user experience.
 
-\<p align="center">   \<a href="[https://github.com/d2vy/DivineCord/releases](https://github.com/d2vy/DivineCord/releases)">Download\</a> •   \<a href="[https://github.com/d2vy/DivineCord/issues](https://github.com/d2vy/DivineCord/issues)">Report a Bug\</a> •   \<a href="[https://github.com/d2vy/DivineCord/releases](https://github.com/d2vy/DivineCord/releases)">Changelog\</a> \</p>
+## Features
 
----
+- **Native Plugin System** — Extend the client with built-in plugins.
+- **Customizable Experience** — Additional interface options and visual customization.
+- **Themes and Translations** — Customize the appearance and language experience.
+- **Voice Features** — Voice communication and additional voice-related functionality.
+- **Desktop Application** — Built with Rust and egui/eframe.
 
-## 📸 Screenshots
+## Plugins
 
-\<p align="center">
-&#x20; \<i>DivineCord application screenshots coming soon.\</i>
-\</p>
+DivineCord includes plugins inspired by functionality found in projects such as:
 
-\<!-- Replace these placeholders with actual screenshots -->
+- [Vencord](https://github.com/Vendicated/Vencord)
+- [Equicord](https://github.com/Equicord/Equicord)
 
-\<p align="center">   \<img src="screenshots/main.png" width="85%" alt="DivineCord Main Interface" /> \</p>
+Some plugins are independent native Rust implementations based on the behavior and descriptions of the original plugins.
 
-\<p align="center">   \<img src="screenshots/settings.png" width="85%" alt="DivineCord Settings" /> \</p>
+See `NOTICE.md` and `THIRD_PARTY_NOTICES.md` for attribution and third-party notices.
 
----
+## Screenshots
 
-## ✨ Features
+*Screenshots coming soon.*
 
-| Feature        | Description                    |
-| -------------- | ------------------------------ |
-| ⚡ Performance  | Built with Rust                |
-| 🎨 Modern UI   | Powered by egui                |
-| 🎧 Voice       | Integrated voice functionality |
-| 🎵 Now Playing | Music presence integration     |
-| 🖥️ Windows    | Native Windows application     |
-| 📦 Installer   | Dedicated Windows installer    |
-| 🔒 Security    | Cryptographic components       |
+## Installation
 
----
+1. Visit the [DivineCord GitHub repository](https://github.com/d2vy/DivineCord).
+2. Open the **Releases** section.
+3. Download the installer for your platform, if a release is available.
+4. Run the installer and follow the instructions.
 
-## 🛠️ Technology Stack
+## Development
 
-\<p>   \<img src="[https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/egui-3B82F6?style=for-the-badge](https://img.shields.io/badge/egui-3B82F6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Cargo-DEA584?style=for-the-badge&logo=rust&logoColor=black](https://img.shields.io/badge/Cargo-DEA584?style=for-the-badge\&logo=rust\&logoColor=black)" /> \</p>
+DivineCord is a Rust workspace project.
 
-- **Rust** — Core application language.
-- **egui / eframe** — Graphical user interface.
-- **egui_glow** — Graphics rendering.
-- **winit** — Window management.
-- **BoringSSL** — Cryptographic functionality.
-- **OpenH264** — Video codec support.
-
----
-
-## 📥 Download
-
-\<p align="center">   \<a href="[https://github.com/d2vy/DivineCord/releases](https://github.com/d2vy/DivineCord/releases)">     \<img src="[https://img.shields.io/badge/Download-DivineCord-blue?style=for-the-badge&logo=windows](https://img.shields.io/badge/Download-DivineCord-blue?style=for-the-badge\&logo=windows)" />   \</a> \</p>
-
-Download the latest available Windows installer from:
-
-[**GitHub Releases →**](https://github.com/d2vy/DivineCord/releases)
-
----
-
-## 🚀 Building from Source
-
-### Requirements
-
-- Windows 10 or newer (verify against your build).
-- Rust toolchain.
-- Cargo.
-- Visual Studio C++ Build Tools.
-- Git.
-
-### Clone
+To work on the source code, install the Rust toolchain and clone the repository:
 
 ```bash
 git clone https://github.com/d2vy/DivineCord.git
 cd DivineCord
 ```
 
-### Build
+Build instructions and additional development requirements may vary by version.
 
-```bash
-cargo build --release
-```
-
-### Run
-
-```bash
-cargo run
-```
-
-### Build Installer
-
-```powershell
-.\build-installer.cmd
-```
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 DivineCord/
 ├── apps/
-│   ├── rustcord/
-│   └── setup/
+│   ├── rustcord/       # Desktop application
+│   └── setup/          # Installer
 ├── crates/
-│   ├── discord/
-│   ├── nowplaying/
-│   ├── nowplaying-mac-helper/
-│   ├── rencord/
-│   └── voice/
-├── Cargo.toml
-└── README.md
+│   ├── discord/        # Discord client functionality
+│   ├── nowplaying/     # Now-playing integration
+│   ├── rencord/        # Native plugin system
+│   └── voice/          # Voice functionality
+├── LICENSE
+├── NOTICE.md
+└── THIRD_PARTY_NOTICES.md
 ```
 
----
+## License
 
-## 🔄 Updates
+DivineCord is based on RustCord by VRonGitHub, which is licensed under the **PolyForm Noncommercial License 1.0.0**.
 
-New versions will be announced through GitHub Releases.
+Different components and dependencies may have their own licenses and conditions.
 
-[View Releases →](https://github.com/d2vy/DivineCord/releases)
+Please read the following files before using, modifying, or redistributing the project:
 
----
+- `LICENSE`
+- `NOTICE.md`
+- `THIRD_PARTY_NOTICES.md`
 
-## ⚠️ Disclaimer
+The license of an individual component does not necessarily apply to the entire project.
 
-DivineCord is an independent third-party project and is not affiliated with, endorsed by, or officially connected to Discord Inc.
+## Disclaimer
+
+DivineCord is an independent third-party Discord client and is not affiliated with, endorsed by, or officially supported by Discord Inc.
 
 Discord is a trademark of Discord Inc.
 
-Users are responsible for ensuring their use complies with Discord's Terms of Service and applicable policies.
-
 ---
 
-## 📜 License
-
-DivineCord is licensed under the **PolyForm Noncommercial License 1.0.0**.
-
-See [LICENSE](LICENSE) for details.
-
----
-
-\<p align="center">
-&#x20; \<b>Made with ❤️ and Rust\</b>
-&#x20; \<br/>
-&#x20; \<a href="[https://github.com/d2vy/DivineCord](https://github.com/d2vy/DivineCord)">GitHub Repository\</a>
-\</p>
+**Made with Rust by DivineLegendary.**

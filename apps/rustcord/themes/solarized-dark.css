@@ -1,0 +1,13 @@
+/**
+ * @name Solarized Dark
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #268bd2; --brand-360: #268bd2; --brand-experiment: #268bd2;
+  --text-normal: #93a1a1; --header-primary: #ffffff;
+  --background-primary: #002b36; --background-secondary: #00212b; --background-secondary-alt: #00212b;
+  --background-tertiary: #00212b; --background-floating: #073642;
+  --background-base-low: #002b36; --background-base-lower: #00212b; --background-base-lowest: #00212b;
+  --chat-background-default: #002b36; --channeltextarea-background: #073642;
+}

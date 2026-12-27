@@ -1,0 +1,13 @@
+/**
+ * @name Hisoka
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff2ea6; --brand-360: #ff2ea6; --brand-experiment: #ff2ea6;
+  --text-normal: #ffe6f4; --header-primary: #ffffff;
+  --background-primary: #220b1a; --background-secondary: #14060f; --background-secondary-alt: #14060f;
+  --background-tertiary: #14060f; --background-floating: #381230;
+  --background-base-low: #220b1a; --background-base-lower: #14060f; --background-base-lowest: #14060f;
+  --chat-background-default: #220b1a; --channeltextarea-background: #381230;
+}

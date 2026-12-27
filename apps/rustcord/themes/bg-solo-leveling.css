@@ -1,0 +1,17 @@
+/**
+ * @name Solo Leveling
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3b4dcc; --brand-360: #3b4dcc; --brand-experiment: #3b4dcc;
+  --text-normal: #eaecf7; --header-primary: #ffffff;
+  --background-primary: #0e0f1cd8; --background-secondary: #080911e0; --background-secondary-alt: #080911e0;
+  --background-tertiary: #080911ea; --background-floating: #191b2df0;
+  --background-base-low: #0e0f1cd8; --background-base-lower: #080911e0; --background-base-lowest: #080911ea;
+  --chat-background-default: #0e0f1cc8; --channeltextarea-background: #191b2de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-080.jpg") !important;
+}

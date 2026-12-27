@@ -1,0 +1,13 @@
+/**
+ * @name Frieren
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7fe3d6; --brand-360: #7fe3d6; --brand-experiment: #7fe3d6;
+  --text-normal: #e8fffb; --header-primary: #ffffff;
+  --background-primary: #0d222c; --background-secondary: #07131a; --background-secondary-alt: #07131a;
+  --background-tertiary: #07131a; --background-floating: #143542;
+  --background-base-low: #0d222c; --background-base-lower: #07131a; --background-base-lowest: #07131a;
+  --chat-background-default: #0d222c; --channeltextarea-background: #143542;
+}

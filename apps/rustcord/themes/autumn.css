@@ -1,0 +1,13 @@
+/**
+ * @name Autumn
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e67e22; --brand-360: #e67e22; --brand-experiment: #e67e22;
+  --text-normal: #fff0de; --header-primary: #ffffff;
+  --background-primary: #221209; --background-secondary: #140a05; --background-secondary-alt: #140a05;
+  --background-tertiary: #140a05; --background-floating: #38200e;
+  --background-base-low: #221209; --background-base-lower: #140a05; --background-base-lowest: #140a05;
+  --chat-background-default: #221209; --channeltextarea-background: #38200e;
+}

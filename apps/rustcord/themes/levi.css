@@ -1,0 +1,13 @@
+/**
+ * @name Levi
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #9fb3a8; --brand-360: #9fb3a8; --brand-experiment: #9fb3a8;
+  --text-normal: #eef2ef; --header-primary: #ffffff;
+  --background-primary: #171a1c; --background-secondary: #0e1011; --background-secondary-alt: #0e1011;
+  --background-tertiary: #0e1011; --background-floating: #25292c;
+  --background-base-low: #171a1c; --background-base-lower: #0e1011; --background-base-lowest: #0e1011;
+  --chat-background-default: #171a1c; --channeltextarea-background: #25292c;
+}

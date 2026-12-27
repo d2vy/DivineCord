@@ -1,0 +1,1 @@
+The fonts in this folder come from Google Fonts (github.com/google/fonts) and are licensed under the SIL Open Font License 1.1 (openfontlicense.org). Each font belongs to its authors; see the Google Fonts repository for each font's own copyright line.

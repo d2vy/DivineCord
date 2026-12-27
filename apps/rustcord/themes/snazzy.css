@@ -1,0 +1,13 @@
+/**
+ * @name Snazzy
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #57c7ff; --brand-360: #57c7ff; --brand-experiment: #57c7ff;
+  --text-normal: #f1f1f0; --header-primary: #ffffff;
+  --background-primary: #282a36; --background-secondary: #1e1f29; --background-secondary-alt: #1e1f29;
+  --background-tertiary: #1e1f29; --background-floating: #34353e;
+  --background-base-low: #282a36; --background-base-lower: #1e1f29; --background-base-lowest: #1e1f29;
+  --chat-background-default: #282a36; --channeltextarea-background: #34353e;
+}

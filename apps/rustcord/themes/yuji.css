@@ -1,0 +1,13 @@
+/**
+ * @name Yuji Itadori
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff4d6d; --brand-360: #ff4d6d; --brand-experiment: #ff4d6d;
+  --text-normal: #ffe8ee; --header-primary: #ffffff;
+  --background-primary: #1a0a10; --background-secondary: #0d0507; --background-secondary-alt: #0d0507;
+  --background-tertiary: #0d0507; --background-floating: #2e1120;
+  --background-base-low: #1a0a10; --background-base-lower: #0d0507; --background-base-lowest: #0d0507;
+  --chat-background-default: #1a0a10; --channeltextarea-background: #2e1120;
+}

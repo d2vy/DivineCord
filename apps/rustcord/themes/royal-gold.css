@@ -1,0 +1,13 @@
+/**
+ * @name Royal Gold
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e6b422; --brand-360: #e6b422; --brand-experiment: #e6b422;
+  --text-normal: #fff4d0; --header-primary: #ffffff;
+  --background-primary: #191309; --background-secondary: #0d0a05; --background-secondary-alt: #0d0a05;
+  --background-tertiary: #0d0a05; --background-floating: #2b210f;
+  --background-base-low: #191309; --background-base-lower: #0d0a05; --background-base-lowest: #0d0a05;
+  --chat-background-default: #191309; --channeltextarea-background: #2b210f;
+}

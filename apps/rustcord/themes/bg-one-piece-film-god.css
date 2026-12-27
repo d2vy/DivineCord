@@ -1,0 +1,17 @@
+/**
+ * @name One Piece Film God
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #68c2d5; --brand-360: #68c2d5; --brand-experiment: #68c2d5;
+  --text-normal: #eaf5f7; --header-primary: #ffffff;
+  --background-primary: #0e191cd8; --background-secondary: #081011e0; --background-secondary-alt: #081011e0;
+  --background-tertiary: #081011ea; --background-floating: #192a2df0;
+  --background-base-low: #0e191cd8; --background-base-lower: #081011e0; --background-base-lowest: #081011ea;
+  --chat-background-default: #0e191cc8; --channeltextarea-background: #192a2de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-069.jpg") !important;
+}

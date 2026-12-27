@@ -1,0 +1,17 @@
+/**
+ * @name Sosuke Aizen Bleach
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #9170cc; --brand-360: #9170cc; --brand-experiment: #9170cc;
+  --text-normal: #efeaf7; --header-primary: #ffffff;
+  --background-primary: #130e1cd8; --background-secondary: #0b0811e0; --background-secondary-alt: #0b0811e0;
+  --background-tertiary: #0b0811ea; --background-floating: #20192df0;
+  --background-base-low: #130e1cd8; --background-base-lower: #0b0811e0; --background-base-lowest: #0b0811ea;
+  --chat-background-default: #130e1cc8; --channeltextarea-background: #20192de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-083.jpg") !important;
+}

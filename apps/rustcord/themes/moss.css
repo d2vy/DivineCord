@@ -1,0 +1,13 @@
+/**
+ * @name Moss
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #9acd32; --brand-360: #9acd32; --brand-experiment: #9acd32;
+  --text-normal: #f1ffd8; --header-primary: #ffffff;
+  --background-primary: #121b0e; --background-secondary: #0a1008; --background-secondary-alt: #0a1008;
+  --background-tertiary: #0a1008; --background-floating: #1e2d17;
+  --background-base-low: #121b0e; --background-base-lower: #0a1008; --background-base-lowest: #0a1008;
+  --chat-background-default: #121b0e; --channeltextarea-background: #1e2d17;
+}

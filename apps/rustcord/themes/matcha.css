@@ -1,0 +1,13 @@
+/**
+ * @name Matcha
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #8bc34a; --brand-360: #8bc34a; --brand-experiment: #8bc34a;
+  --text-normal: #eaf5e1; --header-primary: #ffffff;
+  --background-primary: #16251a; --background-secondary: #0f1a12; --background-secondary-alt: #0f1a12;
+  --background-tertiary: #0f1a12; --background-floating: #21382a;
+  --background-base-low: #16251a; --background-base-lower: #0f1a12; --background-base-lowest: #0f1a12;
+  --chat-background-default: #16251a; --channeltextarea-background: #21382a;
+}

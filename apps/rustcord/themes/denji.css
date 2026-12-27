@@ -1,0 +1,13 @@
+/**
+ * @name Denji
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff5a1f; --brand-360: #ff5a1f; --brand-experiment: #ff5a1f;
+  --text-normal: #fff0e6; --header-primary: #ffffff;
+  --background-primary: #241008; --background-secondary: #150703; --background-secondary-alt: #150703;
+  --background-tertiary: #150703; --background-floating: #3a190c;
+  --background-base-low: #241008; --background-base-lower: #150703; --background-base-lowest: #150703;
+  --chat-background-default: #241008; --channeltextarea-background: #3a190c;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Cherry Blossom Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffb3d9; --brand-360: #ffb3d9; --brand-experiment: #ffb3d9;
+  --text-normal: #fff0f8; --header-primary: #ffffff;
+  --background-primary: #26121f; --background-secondary: #170b13; --background-secondary-alt: #170b13;
+  --background-tertiary: #170b13; --background-floating: #3f1c33;
+  --background-base-low: #26121f; --background-base-lower: #170b13; --background-base-lowest: #170b13;
+  --chat-background-default: #26121f; --channeltextarea-background: #3f1c33;
+}

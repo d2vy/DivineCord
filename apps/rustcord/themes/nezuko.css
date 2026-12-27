@@ -1,0 +1,13 @@
+/**
+ * @name Nezuko
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7aa2; --brand-360: #ff7aa2; --brand-experiment: #ff7aa2;
+  --text-normal: #fff0f5; --header-primary: #ffffff;
+  --background-primary: #2a1119; --background-secondary: #1c0a12; --background-secondary-alt: #1c0a12;
+  --background-tertiary: #1c0a12; --background-floating: #401a28;
+  --background-base-low: #2a1119; --background-base-lower: #1c0a12; --background-base-lowest: #1c0a12;
+  --chat-background-default: #2a1119; --channeltextarea-background: #401a28;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Goku · Ultra Instinct
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c9d6ea; --brand-360: #c9d6ea; --brand-experiment: #c9d6ea;
+  --text-normal: #f2f6ff; --header-primary: #ffffff;
+  --background-primary: #141b30; --background-secondary: #0a0e1a; --background-secondary-alt: #0a0e1a;
+  --background-tertiary: #0a0e1a; --background-floating: #243050;
+  --background-base-low: #141b30; --background-base-lower: #0a0e1a; --background-base-lowest: #0a0e1a;
+  --chat-background-default: #141b30; --channeltextarea-background: #243050;
+}

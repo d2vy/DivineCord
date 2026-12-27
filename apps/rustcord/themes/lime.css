@@ -1,0 +1,13 @@
+/**
+ * @name Lime
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b5e61d; --brand-360: #b5e61d; --brand-experiment: #b5e61d;
+  --text-normal: #f4ffd6; --header-primary: #ffffff;
+  --background-primary: #141d08; --background-secondary: #0c1204; --background-secondary-alt: #0c1204;
+  --background-tertiary: #0c1204; --background-floating: #222f0f;
+  --background-base-low: #141d08; --background-base-lower: #0c1204; --background-base-lowest: #0c1204;
+  --chat-background-default: #141d08; --channeltextarea-background: #222f0f;
+}

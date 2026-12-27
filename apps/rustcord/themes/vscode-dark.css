@@ -1,0 +1,13 @@
+/**
+ * @name VS Code Dark
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #007acc; --brand-360: #007acc; --brand-experiment: #007acc;
+  --text-normal: #d4d4d4; --header-primary: #ffffff;
+  --background-primary: #1e1e1e; --background-secondary: #181818; --background-secondary-alt: #181818;
+  --background-tertiary: #181818; --background-floating: #2d2d30;
+  --background-base-low: #1e1e1e; --background-base-lower: #181818; --background-base-lowest: #181818;
+  --chat-background-default: #1e1e1e; --channeltextarea-background: #2d2d30;
+}

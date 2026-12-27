@@ -1,0 +1,13 @@
+/**
+ * @name Kaneki Ken
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b00020; --brand-360: #b00020; --brand-experiment: #b00020;
+  --text-normal: #f0f0f0; --header-primary: #ffffff;
+  --background-primary: #14141a; --background-secondary: #08080b; --background-secondary-alt: #08080b;
+  --background-tertiary: #08080b; --background-floating: #22222c;
+  --background-base-low: #14141a; --background-base-lower: #08080b; --background-base-lowest: #08080b;
+  --chat-background-default: #14141a; --channeltextarea-background: #22222c;
+}

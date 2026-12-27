@@ -1,0 +1,13 @@
+/**
+ * @name Rose Gold
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e8a79a; --brand-360: #e8a79a; --brand-experiment: #e8a79a;
+  --text-normal: #fdeeea; --header-primary: #ffffff;
+  --background-primary: #241616; --background-secondary: #160d0d; --background-secondary-alt: #160d0d;
+  --background-tertiary: #160d0d; --background-floating: #3a2323;
+  --background-base-low: #241616; --background-base-lower: #160d0d; --background-base-lowest: #160d0d;
+  --chat-background-default: #241616; --channeltextarea-background: #3a2323;
+}

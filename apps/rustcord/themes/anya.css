@@ -1,0 +1,13 @@
+/**
+ * @name Anya
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff8fc2; --brand-360: #ff8fc2; --brand-experiment: #ff8fc2;
+  --text-normal: #fff0f7; --header-primary: #ffffff;
+  --background-primary: #2a1220; --background-secondary: #1a0b12; --background-secondary-alt: #1a0b12;
+  --background-tertiary: #1a0b12; --background-floating: #431d34;
+  --background-base-low: #2a1220; --background-base-lower: #1a0b12; --background-base-lowest: #1a0b12;
+  --chat-background-default: #2a1220; --channeltextarea-background: #431d34;
+}

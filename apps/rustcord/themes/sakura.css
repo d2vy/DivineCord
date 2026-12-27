@@ -1,0 +1,13 @@
+/**
+ * @name Sakura
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffb7c5; --brand-360: #ffb7c5; --brand-experiment: #ffb7c5;
+  --text-normal: #fff0f4; --header-primary: #ffffff;
+  --background-primary: #2d1a22; --background-secondary: #1f1217; --background-secondary-alt: #1f1217;
+  --background-tertiary: #1f1217; --background-floating: #432633;
+  --background-base-low: #2d1a22; --background-base-lower: #1f1217; --background-base-lowest: #1f1217;
+  --chat-background-default: #2d1a22; --channeltextarea-background: #432633;
+}

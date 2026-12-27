@@ -1,0 +1,17 @@
+/**
+ * @name Jinshi Maomao
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cc5449; --brand-360: #cc5449; --brand-experiment: #cc5449;
+  --text-normal: #f7ecea; --header-primary: #ffffff;
+  --background-primary: #1c0f0ed8; --background-secondary: #110808e0; --background-secondary-alt: #110808e0;
+  --background-tertiary: #110808ea; --background-floating: #2d1b19f0;
+  --background-base-low: #1c0f0ed8; --background-base-lower: #110808e0; --background-base-lowest: #110808ea;
+  --chat-background-default: #1c0f0ec8; --channeltextarea-background: #2d1b19e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-040.jpg") !important;
+}

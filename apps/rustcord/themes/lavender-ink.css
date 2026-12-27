@@ -1,0 +1,13 @@
+/**
+ * @name Lavender Ink
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b39ddb; --brand-360: #b39ddb; --brand-experiment: #b39ddb;
+  --text-normal: #f3eefb; --header-primary: #ffffff;
+  --background-primary: #1a1428; --background-secondary: #100c18; --background-secondary-alt: #100c18;
+  --background-tertiary: #100c18; --background-floating: #2a2040;
+  --background-base-low: #1a1428; --background-base-lower: #100c18; --background-base-lowest: #100c18;
+  --chat-background-default: #1a1428; --channeltextarea-background: #2a2040;
+}

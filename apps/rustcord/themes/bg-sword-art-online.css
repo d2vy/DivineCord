@@ -1,0 +1,17 @@
+/**
+ * @name Sword Art Online
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3674cc; --brand-360: #3674cc; --brand-experiment: #3674cc;
+  --text-normal: #eaf0f7; --header-primary: #ffffff;
+  --background-primary: #0e131cd8; --background-secondary: #080c11e0; --background-secondary-alt: #080c11e0;
+  --background-tertiary: #080c11ea; --background-floating: #19212df0;
+  --background-base-low: #0e131cd8; --background-base-lower: #080c11e0; --background-base-lowest: #080c11ea;
+  --chat-background-default: #0e131cc8; --channeltextarea-background: #19212de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-089.jpg") !important;
+}

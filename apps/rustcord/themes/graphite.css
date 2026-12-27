@@ -1,0 +1,13 @@
+/**
+ * @name Graphite
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b0b3b8; --brand-360: #b0b3b8; --brand-experiment: #b0b3b8;
+  --text-normal: #eaeaec; --header-primary: #ffffff;
+  --background-primary: #171718; --background-secondary: #0f0f10; --background-secondary-alt: #0f0f10;
+  --background-tertiary: #0f0f10; --background-floating: #232325;
+  --background-base-low: #171718; --background-base-lower: #0f0f10; --background-base-lowest: #0f0f10;
+  --chat-background-default: #171718; --channeltextarea-background: #232325;
+}

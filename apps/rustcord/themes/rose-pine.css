@@ -1,0 +1,13 @@
+/**
+ * @name Rosé Pine
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #eb6f92; --brand-360: #eb6f92; --brand-experiment: #eb6f92;
+  --text-normal: #e0def4; --header-primary: #ffffff;
+  --background-primary: #1f1d2e; --background-secondary: #191724; --background-secondary-alt: #191724;
+  --background-tertiary: #191724; --background-floating: #26233a;
+  --background-base-low: #1f1d2e; --background-base-lower: #191724; --background-base-lowest: #191724;
+  --chat-background-default: #1f1d2e; --channeltextarea-background: #26233a;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Zero Two
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff4d6d; --brand-360: #ff4d6d; --brand-experiment: #ff4d6d;
+  --text-normal: #fff0f3; --header-primary: #ffffff;
+  --background-primary: #2c0b17; --background-secondary: #1a060c; --background-secondary-alt: #1a060c;
+  --background-tertiary: #1a060c; --background-floating: #4a1226;
+  --background-base-low: #2c0b17; --background-base-lower: #1a060c; --background-base-lowest: #1a060c;
+  --chat-background-default: #2c0b17; --channeltextarea-background: #4a1226;
+}

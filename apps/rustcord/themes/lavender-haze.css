@@ -1,0 +1,13 @@
+/**
+ * @name Lavender Haze
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c4b5fd; --brand-360: #c4b5fd; --brand-experiment: #c4b5fd;
+  --text-normal: #f3efff; --header-primary: #ffffff;
+  --background-primary: #1c1530; --background-secondary: #120d1c; --background-secondary-alt: #120d1c;
+  --background-tertiary: #120d1c; --background-floating: #2d2250;
+  --background-base-low: #1c1530; --background-base-lower: #120d1c; --background-base-lowest: #120d1c;
+  --chat-background-default: #1c1530; --channeltextarea-background: #2d2250;
+}

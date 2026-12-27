@@ -1,0 +1,13 @@
+/**
+ * @name Bocchi
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff6fa8; --brand-360: #ff6fa8; --brand-experiment: #ff6fa8;
+  --text-normal: #ffeaf4; --header-primary: #ffffff;
+  --background-primary: #2b1121; --background-secondary: #1a0a14; --background-secondary-alt: #1a0a14;
+  --background-tertiary: #1a0a14; --background-floating: #44193a;
+  --background-base-low: #2b1121; --background-base-lower: #1a0a14; --background-base-lowest: #1a0a14;
+  --chat-background-default: #2b1121; --channeltextarea-background: #44193a;
+}

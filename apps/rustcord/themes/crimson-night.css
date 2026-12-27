@@ -1,0 +1,13 @@
+/**
+ * @name Crimson Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #dc143c; --brand-360: #dc143c; --brand-experiment: #dc143c;
+  --text-normal: #ffe5ea; --header-primary: #ffffff;
+  --background-primary: #16050a; --background-secondary: #0a0204; --background-secondary-alt: #0a0204;
+  --background-tertiary: #0a0204; --background-floating: #290a14;
+  --background-base-low: #16050a; --background-base-lower: #0a0204; --background-base-lowest: #0a0204;
+  --chat-background-default: #16050a; --channeltextarea-background: #290a14;
+}

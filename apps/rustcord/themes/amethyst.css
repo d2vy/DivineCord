@@ -1,0 +1,13 @@
+/**
+ * @name Amethyst
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #9b5de5; --brand-360: #9b5de5; --brand-experiment: #9b5de5;
+  --text-normal: #f0e8ff; --header-primary: #ffffff;
+  --background-primary: #160d29; --background-secondary: #0c0716; --background-secondary-alt: #0c0716;
+  --background-tertiary: #0c0716; --background-floating: #251748;
+  --background-base-low: #160d29; --background-base-lower: #0c0716; --background-base-lowest: #0c0716;
+  --chat-background-default: #160d29; --channeltextarea-background: #251748;
+}

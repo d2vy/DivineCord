@@ -1,0 +1,13 @@
+/**
+ * @name Eren
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7da58a; --brand-360: #7da58a; --brand-experiment: #7da58a;
+  --text-normal: #eaf1ec; --header-primary: #ffffff;
+  --background-primary: #141a15; --background-secondary: #0b0d0b; --background-secondary-alt: #0b0d0b;
+  --background-tertiary: #0b0d0b; --background-floating: #232d25;
+  --background-base-low: #141a15; --background-base-lower: #0b0d0b; --background-base-lowest: #0b0d0b;
+  --chat-background-default: #141a15; --channeltextarea-background: #232d25;
+}

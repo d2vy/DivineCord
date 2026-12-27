@@ -1,0 +1,13 @@
+/**
+ * @name Rem
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #59b8ff; --brand-360: #59b8ff; --brand-experiment: #59b8ff;
+  --text-normal: #e8f4ff; --header-primary: #ffffff;
+  --background-primary: #0c1836; --background-secondary: #060d1f; --background-secondary-alt: #060d1f;
+  --background-tertiary: #060d1f; --background-floating: #16295c;
+  --background-base-low: #0c1836; --background-base-lower: #060d1f; --background-base-lowest: #060d1f;
+  --chat-background-default: #0c1836; --channeltextarea-background: #16295c;
+}

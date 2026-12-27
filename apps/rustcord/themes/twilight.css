@@ -1,0 +1,13 @@
+/**
+ * @name Twilight
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff8c69; --brand-360: #ff8c69; --brand-experiment: #ff8c69;
+  --text-normal: #fff0e8; --header-primary: #ffffff;
+  --background-primary: #1a1433; --background-secondary: #0e0a1c; --background-secondary-alt: #0e0a1c;
+  --background-tertiary: #0e0a1c; --background-floating: #2b2150;
+  --background-base-low: #1a1433; --background-base-lower: #0e0a1c; --background-base-lowest: #0e0a1c;
+  --chat-background-default: #1a1433; --channeltextarea-background: #2b2150;
+}

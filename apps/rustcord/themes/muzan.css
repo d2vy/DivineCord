@@ -1,0 +1,13 @@
+/**
+ * @name Muzan
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #d1203f; --brand-360: #d1203f; --brand-experiment: #d1203f;
+  --text-normal: #f6e6ee; --header-primary: #ffffff;
+  --background-primary: #170820; --background-secondary: #0c0410; --background-secondary-alt: #0c0410;
+  --background-tertiary: #0c0410; --background-floating: #2a0f3a;
+  --background-base-low: #170820; --background-base-lower: #0c0410; --background-base-lowest: #0c0410;
+  --chat-background-default: #170820; --channeltextarea-background: #2a0f3a;
+}

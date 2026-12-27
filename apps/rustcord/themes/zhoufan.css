@@ -1,0 +1,13 @@
+/**
+ * @name Zhou Fan · Demonic Emperor
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e11d2e; --brand-360: #e11d2e; --brand-experiment: #e11d2e;
+  --text-normal: #ffe5e5; --header-primary: #ffffff;
+  --background-primary: #160608; --background-secondary: #0a0305; --background-secondary-alt: #0a0305;
+  --background-tertiary: #0a0305; --background-floating: #2a0a0f;
+  --background-base-low: #160608; --background-base-lower: #0a0305; --background-base-lowest: #0a0305;
+  --chat-background-default: #160608; --channeltextarea-background: #2a0a0f;
+}

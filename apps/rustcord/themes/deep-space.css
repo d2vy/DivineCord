@@ -1,0 +1,13 @@
+/**
+ * @name Deep Space
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #6c8cff; --brand-360: #6c8cff; --brand-experiment: #6c8cff;
+  --text-normal: #e8ecff; --header-primary: #ffffff;
+  --background-primary: #0b0d1c; --background-secondary: #05060f; --background-secondary-alt: #05060f;
+  --background-tertiary: #05060f; --background-floating: #151a33;
+  --background-base-low: #0b0d1c; --background-base-lower: #05060f; --background-base-lowest: #05060f;
+  --chat-background-default: #0b0d1c; --channeltextarea-background: #151a33;
+}

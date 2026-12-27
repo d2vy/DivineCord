@@ -1,0 +1,13 @@
+/**
+ * @name Coffee
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #d9a066; --brand-360: #d9a066; --brand-experiment: #d9a066;
+  --text-normal: #f6e9dc; --header-primary: #ffffff;
+  --background-primary: #1b130e; --background-secondary: #0f0a07; --background-secondary-alt: #0f0a07;
+  --background-tertiary: #0f0a07; --background-floating: #2e2017;
+  --background-base-low: #1b130e; --background-base-lower: #0f0a07; --background-base-lowest: #0f0a07;
+  --chat-background-default: #1b130e; --channeltextarea-background: #2e2017;
+}

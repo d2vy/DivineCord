@@ -1,0 +1,17 @@
+/**
+ * @name Avengers Doomsday Cathedral
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #becc51; --brand-360: #becc51; --brand-experiment: #becc51;
+  --text-normal: #f6f7ea; --header-primary: #ffffff;
+  --background-primary: #1a1c0ed8; --background-secondary: #101108e0; --background-secondary-alt: #101108e0;
+  --background-tertiary: #101108ea; --background-floating: #2b2d19f0;
+  --background-base-low: #1a1c0ed8; --background-base-lower: #101108e0; --background-base-lowest: #101108ea;
+  --chat-background-default: #1a1c0ec8; --channeltextarea-background: #2b2d19e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-106.jpg") !important;
+}

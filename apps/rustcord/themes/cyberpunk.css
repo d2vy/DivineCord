@@ -1,0 +1,13 @@
+/**
+ * @name Cyberpunk
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #fcee0a; --brand-360: #fcee0a; --brand-experiment: #fcee0a;
+  --text-normal: #e8f9ff; --header-primary: #ffffff;
+  --background-primary: #12121f; --background-secondary: #0a0a12; --background-secondary-alt: #0a0a12;
+  --background-tertiary: #0a0a12; --background-floating: #1f1f38;
+  --background-base-low: #12121f; --background-base-lower: #0a0a12; --background-base-lowest: #0a0a12;
+  --chat-background-default: #12121f; --channeltextarea-background: #1f1f38;
+}

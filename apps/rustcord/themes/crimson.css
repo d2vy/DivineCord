@@ -1,0 +1,13 @@
+/**
+ * @name Crimson
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff2442; --brand-360: #ff2442; --brand-experiment: #ff2442;
+  --text-normal: #ffe8ec; --header-primary: #ffffff;
+  --background-primary: #1a050a; --background-secondary: #0d0205; --background-secondary-alt: #0d0205;
+  --background-tertiary: #0d0205; --background-floating: #2e0a14;
+  --background-base-low: #1a050a; --background-base-lower: #0d0205; --background-base-lowest: #0d0205;
+  --chat-background-default: #1a050a; --channeltextarea-background: #2e0a14;
+}

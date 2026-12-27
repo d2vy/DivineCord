@@ -1,0 +1,13 @@
+/**
+ * @name Night Owl
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #82aaff; --brand-360: #82aaff; --brand-experiment: #82aaff;
+  --text-normal: #d6deeb; --header-primary: #ffffff;
+  --background-primary: #011627; --background-secondary: #010e1a; --background-secondary-alt: #010e1a;
+  --background-tertiary: #010e1a; --background-floating: #0b2942;
+  --background-base-low: #011627; --background-base-lower: #010e1a; --background-base-lowest: #010e1a;
+  --chat-background-default: #011627; --channeltextarea-background: #0b2942;
+}

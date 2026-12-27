@@ -1,0 +1,13 @@
+/**
+ * @name Vegeta
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3b6cff; --brand-360: #3b6cff; --brand-experiment: #3b6cff;
+  --text-normal: #eef3ff; --header-primary: #ffffff;
+  --background-primary: #0d1a44; --background-secondary: #060b1f; --background-secondary-alt: #060b1f;
+  --background-tertiary: #060b1f; --background-floating: #17307a;
+  --background-base-low: #0d1a44; --background-base-lower: #060b1f; --background-base-lowest: #060b1f;
+  --chat-background-default: #0d1a44; --channeltextarea-background: #17307a;
+}

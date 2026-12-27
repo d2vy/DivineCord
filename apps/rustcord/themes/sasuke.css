@@ -1,0 +1,13 @@
+/**
+ * @name Sasuke
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7b5cff; --brand-360: #7b5cff; --brand-experiment: #7b5cff;
+  --text-normal: #e9e6ff; --header-primary: #ffffff;
+  --background-primary: #0f0f2b; --background-secondary: #07071a; --background-secondary-alt: #07071a;
+  --background-tertiary: #07071a; --background-floating: #1b1b4a;
+  --background-base-low: #0f0f2b; --background-base-lower: #07071a; --background-base-lowest: #07071a;
+  --chat-background-default: #0f0f2b; --channeltextarea-background: #1b1b4a;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Madara
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c1272d; --brand-360: #c1272d; --brand-experiment: #c1272d;
+  --text-normal: #f3e6e6; --header-primary: #ffffff;
+  --background-primary: #170c0e; --background-secondary: #0b0607; --background-secondary-alt: #0b0607;
+  --background-tertiary: #0b0607; --background-floating: #2a1416;
+  --background-base-low: #170c0e; --background-base-lower: #0b0607; --background-base-lowest: #0b0607;
+  --chat-background-default: #170c0e; --channeltextarea-background: #2a1416;
+}

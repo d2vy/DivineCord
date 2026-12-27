@@ -1,0 +1,13 @@
+/**
+ * @name Synthwave
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff7edb; --brand-360: #ff7edb; --brand-experiment: #ff7edb;
+  --text-normal: #f4eeee; --header-primary: #ffffff;
+  --background-primary: #262335; --background-secondary: #1a1028; --background-secondary-alt: #1a1028;
+  --background-tertiary: #1a1028; --background-floating: #34294f;
+  --background-base-low: #262335; --background-base-lower: #1a1028; --background-base-lowest: #1a1028;
+  --chat-background-default: #262335; --channeltextarea-background: #34294f;
+}

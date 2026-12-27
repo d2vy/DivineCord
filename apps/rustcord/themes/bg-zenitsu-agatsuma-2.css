@@ -1,0 +1,17 @@
+/**
+ * @name Zenitsu Agatsuma 2
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #f5a70d; --brand-360: #f5a70d; --brand-experiment: #f5a70d;
+  --text-normal: #f7f3ea; --header-primary: #ffffff;
+  --background-primary: #1c170ed8; --background-secondary: #110e08e0; --background-secondary-alt: #110e08e0;
+  --background-tertiary: #110e08ea; --background-floating: #2d2619f0;
+  --background-base-low: #1c170ed8; --background-base-lower: #110e08e0; --background-base-lowest: #110e08ea;
+  --chat-background-default: #1c170ec8; --channeltextarea-background: #2d2619e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-102.jpg") !important;
+}

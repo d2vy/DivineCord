@@ -1,0 +1,13 @@
+/**
+ * @name Monokai
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #a6e22e; --brand-360: #a6e22e; --brand-experiment: #a6e22e;
+  --text-normal: #f8f8f2; --header-primary: #ffffff;
+  --background-primary: #272822; --background-secondary: #1e1f1c; --background-secondary-alt: #1e1f1c;
+  --background-tertiary: #1e1f1c; --background-floating: #3e3d32;
+  --background-base-low: #272822; --background-base-lower: #1e1f1c; --background-base-lowest: #1e1f1c;
+  --chat-background-default: #272822; --channeltextarea-background: #3e3d32;
+}

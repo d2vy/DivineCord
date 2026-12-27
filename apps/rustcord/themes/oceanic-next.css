@@ -1,0 +1,13 @@
+/**
+ * @name Oceanic Next
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #6699cc; --brand-360: #6699cc; --brand-experiment: #6699cc;
+  --text-normal: #d8dee9; --header-primary: #ffffff;
+  --background-primary: #223540; --background-secondary: #1b2b34; --background-secondary-alt: #1b2b34;
+  --background-tertiary: #1b2b34; --background-floating: #343d46;
+  --background-base-low: #223540; --background-base-lower: #1b2b34; --background-base-lowest: #1b2b34;
+  --chat-background-default: #223540; --channeltextarea-background: #343d46;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Spacegray
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #8fa1b3; --brand-360: #8fa1b3; --brand-experiment: #8fa1b3;
+  --text-normal: #c0c5ce; --header-primary: #ffffff;
+  --background-primary: #20242a; --background-secondary: #1a1d21; --background-secondary-alt: #1a1d21;
+  --background-tertiary: #1a1d21; --background-floating: #2e343c;
+  --background-base-low: #20242a; --background-base-lower: #1a1d21; --background-base-lowest: #1a1d21;
+  --chat-background-default: #20242a; --channeltextarea-background: #2e343c;
+}

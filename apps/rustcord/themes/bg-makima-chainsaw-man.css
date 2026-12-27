@@ -1,0 +1,17 @@
+/**
+ * @name Makima Chainsaw Man
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #60a0d8; --brand-360: #60a0d8; --brand-experiment: #60a0d8;
+  --text-normal: #eaf1f7; --header-primary: #ffffff;
+  --background-primary: #0e151cd8; --background-secondary: #080d11e0; --background-secondary-alt: #080d11e0;
+  --background-tertiary: #080d11ea; --background-floating: #19242df0;
+  --background-base-low: #0e151cd8; --background-base-lower: #080d11e0; --background-base-lowest: #080d11ea;
+  --chat-background-default: #0e151cc8; --channeltextarea-background: #19242de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-056.jpg") !important;
+}

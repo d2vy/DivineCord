@@ -1,0 +1,13 @@
+/**
+ * @name Mint Ice
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7fffd4; --brand-360: #7fffd4; --brand-experiment: #7fffd4;
+  --text-normal: #e9fffa; --header-primary: #ffffff;
+  --background-primary: #0c1d1b; --background-secondary: #06100f; --background-secondary-alt: #06100f;
+  --background-tertiary: #06100f; --background-floating: #143230;
+  --background-base-low: #0c1d1b; --background-base-lower: #06100f; --background-base-lowest: #06100f;
+  --chat-background-default: #0c1d1b; --channeltextarea-background: #143230;
+}

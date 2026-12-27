@@ -1,0 +1,13 @@
+/**
+ * @name Ocean Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #00b4d8; --brand-360: #00b4d8; --brand-experiment: #00b4d8;
+  --text-normal: #e0f7ff; --header-primary: #ffffff;
+  --background-primary: #05182b; --background-secondary: #020a14; --background-secondary-alt: #020a14;
+  --background-tertiary: #020a14; --background-floating: #0a2b4a;
+  --background-base-low: #05182b; --background-base-lower: #020a14; --background-base-lowest: #020a14;
+  --chat-background-default: #05182b; --channeltextarea-background: #0a2b4a;
+}

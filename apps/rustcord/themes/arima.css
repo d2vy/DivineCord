@@ -1,0 +1,13 @@
+/**
+ * @name Kishou Arima
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #9aa4b8; --brand-360: #9aa4b8; --brand-experiment: #9aa4b8;
+  --text-normal: #e7eaf2; --header-primary: #ffffff;
+  --background-primary: #0e0f14; --background-secondary: #050507; --background-secondary-alt: #050507;
+  --background-tertiary: #050507; --background-floating: #1b1d26;
+  --background-base-low: #0e0f14; --background-base-lower: #050507; --background-base-lowest: #050507;
+  --chat-background-default: #0e0f14; --channeltextarea-background: #1b1d26;
+}

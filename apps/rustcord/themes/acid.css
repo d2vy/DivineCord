@@ -1,0 +1,13 @@
+/**
+ * @name Acid
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c6ff00; --brand-360: #c6ff00; --brand-experiment: #c6ff00;
+  --text-normal: #f6ffd0; --header-primary: #ffffff;
+  --background-primary: #141c02; --background-secondary: #0a0f00; --background-secondary-alt: #0a0f00;
+  --background-tertiary: #0a0f00; --background-floating: #222f05;
+  --background-base-low: #141c02; --background-base-lower: #0a0f00; --background-base-lowest: #0a0f00;
+  --chat-background-default: #141c02; --channeltextarea-background: #222f05;
+}

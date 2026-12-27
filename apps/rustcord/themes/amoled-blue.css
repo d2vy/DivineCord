@@ -1,0 +1,13 @@
+/**
+ * @name AMOLED Blue
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2d8cff; --brand-360: #2d8cff; --brand-experiment: #2d8cff;
+  --text-normal: #e6f1ff; --header-primary: #ffffff;
+  --background-primary: #00050d; --background-secondary: #000000; --background-secondary-alt: #000000;
+  --background-tertiary: #000000; --background-floating: #001026;
+  --background-base-low: #00050d; --background-base-lower: #000000; --background-base-lowest: #000000;
+  --chat-background-default: #00050d; --channeltextarea-background: #001026;
+}

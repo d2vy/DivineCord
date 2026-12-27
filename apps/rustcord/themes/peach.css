@@ -1,0 +1,13 @@
+/**
+ * @name Peach
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffb38a; --brand-360: #ffb38a; --brand-experiment: #ffb38a;
+  --text-normal: #fff0e6; --header-primary: #ffffff;
+  --background-primary: #271913; --background-secondary: #1a100c; --background-secondary-alt: #1a100c;
+  --background-tertiary: #1a100c; --background-floating: #3b261c;
+  --background-base-low: #271913; --background-base-lower: #1a100c; --background-base-lowest: #1a100c;
+  --chat-background-default: #271913; --channeltextarea-background: #3b261c;
+}

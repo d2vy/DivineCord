@@ -1,0 +1,13 @@
+/**
+ * @name Asta
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #53d769; --brand-360: #53d769; --brand-experiment: #53d769;
+  --text-normal: #e9ffee; --header-primary: #ffffff;
+  --background-primary: #0c1a10; --background-secondary: #060d08; --background-secondary-alt: #060d08;
+  --background-tertiary: #060d08; --background-floating: #142d1c;
+  --background-base-low: #0c1a10; --background-base-lower: #060d08; --background-base-lowest: #060d08;
+  --chat-background-default: #0c1a10; --channeltextarea-background: #142d1c;
+}

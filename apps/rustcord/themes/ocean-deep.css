@@ -1,0 +1,13 @@
+/**
+ * @name Ocean Deep
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #38bdf8; --brand-360: #38bdf8; --brand-experiment: #38bdf8;
+  --text-normal: #e6f6ff; --header-primary: #ffffff;
+  --background-primary: #06182a; --background-secondary: #030b14; --background-secondary-alt: #030b14;
+  --background-tertiary: #030b14; --background-floating: #0b2b4a;
+  --background-base-low: #06182a; --background-base-lower: #030b14; --background-base-lowest: #030b14;
+  --chat-background-default: #06182a; --channeltextarea-background: #0b2b4a;
+}

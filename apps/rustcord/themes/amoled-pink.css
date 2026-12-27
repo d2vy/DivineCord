@@ -1,0 +1,13 @@
+/**
+ * @name AMOLED Pink
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff2e93; --brand-360: #ff2e93; --brand-experiment: #ff2e93;
+  --text-normal: #ffe6f2; --header-primary: #ffffff;
+  --background-primary: #0a0006; --background-secondary: #000000; --background-secondary-alt: #000000;
+  --background-tertiary: #000000; --background-floating: #1a0010;
+  --background-base-low: #0a0006; --background-base-lower: #000000; --background-base-lowest: #000000;
+  --chat-background-default: #0a0006; --channeltextarea-background: #1a0010;
+}

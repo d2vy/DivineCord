@@ -1,0 +1,13 @@
+/**
+ * @name Ayu Dark
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e6b450; --brand-360: #e6b450; --brand-experiment: #e6b450;
+  --text-normal: #b3b1ad; --header-primary: #ffffff;
+  --background-primary: #0f1419; --background-secondary: #0a0e14; --background-secondary-alt: #0a0e14;
+  --background-tertiary: #0a0e14; --background-floating: #1a2029;
+  --background-base-low: #0f1419; --background-base-lower: #0a0e14; --background-base-lowest: #0a0e14;
+  --chat-background-default: #0f1419; --channeltextarea-background: #1a2029;
+}

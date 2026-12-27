@@ -1,0 +1,13 @@
+/**
+ * @name Megumi
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #2e5aac; --brand-360: #2e5aac; --brand-experiment: #2e5aac;
+  --text-normal: #e6eefc; --header-primary: #ffffff;
+  --background-primary: #0b1424; --background-secondary: #050a14; --background-secondary-alt: #050a14;
+  --background-tertiary: #050a14; --background-floating: #142640;
+  --background-base-low: #0b1424; --background-base-lower: #050a14; --background-base-lowest: #050a14;
+  --chat-background-default: #0b1424; --channeltextarea-background: #142640;
+}

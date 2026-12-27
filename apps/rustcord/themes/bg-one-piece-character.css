@@ -1,0 +1,17 @@
+/**
+ * @name One Piece Character
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #e18a57; --brand-360: #e18a57; --brand-experiment: #e18a57;
+  --text-normal: #f7efea; --header-primary: #ffffff;
+  --background-primary: #1c130ed8; --background-secondary: #110b08e0; --background-secondary-alt: #110b08e0;
+  --background-tertiary: #110b08ea; --background-floating: #2d2019f0;
+  --background-base-low: #1c130ed8; --background-base-lower: #110b08e0; --background-base-lowest: #110b08ea;
+  --chat-background-default: #1c130ec8; --channeltextarea-background: #2d2019e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-068.jpg") !important;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Mocha Latte
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #c8a27c; --brand-360: #c8a27c; --brand-experiment: #c8a27c;
+  --text-normal: #f3e9de; --header-primary: #ffffff;
+  --background-primary: #211915; --background-secondary: #16110e; --background-secondary-alt: #16110e;
+  --background-tertiary: #16110e; --background-floating: #33271f;
+  --background-base-low: #211915; --background-base-lower: #16110e; --background-base-lowest: #16110e;
+  --chat-background-default: #211915; --channeltextarea-background: #33271f;
+}

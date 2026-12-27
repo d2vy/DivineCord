@@ -1,0 +1,38 @@
+# Builds DivineCord's Windows installer on GitHub's machines when a tag like v0.9.0 is pushed,
+# signs it for the in-app updater, and puts it on a release.
+# Needs one repository secret: UPDATE_SIGNING_KEY (the contents' first line of DIVINECORD-UPDATE-PRIVATE-KEY.txt).
+name: Release
+on:
+  push:
+    tags: ['v*']
+jobs:
+  windows:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install build tools
+        run: choco install nasm cmake llvm -y --no-progress
+      - name: Put NASM on the path
+        run: echo "C:\Program Files\NASM" | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+      - name: Build the installer
+        shell: cmd
+        run: build-installer.cmd
+      - name: Sign it for the updater
+        shell: bash
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          pip install cryptography
+          echo "$UPDATE_SIGNING_KEY" > key.txt
+          VERSION="${GITHUB_REF_NAME#v}"
+          python tools/sign-release.py "dist/DivineCordSetup-$VERSION.exe" "$VERSION" key.txt
+          rm key.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/DivineCordSetup-*.exe
+            dist/DivineCordSetup-*.exe.sha256
+            dist/DivineCordSetup-*.exe.sig

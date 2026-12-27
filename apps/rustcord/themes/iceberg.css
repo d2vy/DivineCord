@@ -1,0 +1,13 @@
+/**
+ * @name Iceberg
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #84a0c6; --brand-360: #84a0c6; --brand-experiment: #84a0c6;
+  --text-normal: #c6c8d1; --header-primary: #ffffff;
+  --background-primary: #161821; --background-secondary: #0f1117; --background-secondary-alt: #0f1117;
+  --background-tertiary: #0f1117; --background-floating: #1e2132;
+  --background-base-low: #161821; --background-base-lower: #0f1117; --background-base-lowest: #0f1117;
+  --chat-background-default: #161821; --channeltextarea-background: #1e2132;
+}

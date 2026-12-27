@@ -1,0 +1,13 @@
+/**
+ * @name One Dark
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #61afef; --brand-360: #61afef; --brand-experiment: #61afef;
+  --text-normal: #abb2bf; --header-primary: #ffffff;
+  --background-primary: #282c34; --background-secondary: #21252b; --background-secondary-alt: #21252b;
+  --background-tertiary: #21252b; --background-floating: #323842;
+  --background-base-low: #282c34; --background-base-lower: #21252b; --background-base-lowest: #21252b;
+  --chat-background-default: #282c34; --channeltextarea-background: #323842;
+}

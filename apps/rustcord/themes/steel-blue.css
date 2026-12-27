@@ -1,0 +1,13 @@
+/**
+ * @name Steel Blue
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #5a8fd0; --brand-360: #5a8fd0; --brand-experiment: #5a8fd0;
+  --text-normal: #e6eefa; --header-primary: #ffffff;
+  --background-primary: #111b27; --background-secondary: #0a1018; --background-secondary-alt: #0a1018;
+  --background-tertiary: #0a1018; --background-floating: #1b2b3e;
+  --background-base-low: #111b27; --background-base-lower: #0a1018; --background-base-lowest: #0a1018;
+  --chat-background-default: #111b27; --channeltextarea-background: #1b2b3e;
+}

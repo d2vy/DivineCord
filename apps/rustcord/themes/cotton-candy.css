@@ -1,0 +1,13 @@
+/**
+ * @name Cotton Candy
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff9ad5; --brand-360: #ff9ad5; --brand-experiment: #ff9ad5;
+  --text-normal: #fff0fa; --header-primary: #ffffff;
+  --background-primary: #241a2b; --background-secondary: #16101a; --background-secondary-alt: #16101a;
+  --background-tertiary: #16101a; --background-floating: #3a2a47;
+  --background-base-low: #241a2b; --background-base-lower: #16101a; --background-base-lowest: #16101a;
+  --chat-background-default: #241a2b; --channeltextarea-background: #3a2a47;
+}

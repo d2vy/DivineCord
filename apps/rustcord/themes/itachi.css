@@ -1,0 +1,13 @@
+/**
+ * @name Itachi
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #d4202e; --brand-360: #d4202e; --brand-experiment: #d4202e;
+  --text-normal: #fbe9e9; --header-primary: #ffffff;
+  --background-primary: #1a090d; --background-secondary: #0b0507; --background-secondary-alt: #0b0507;
+  --background-tertiary: #0b0507; --background-floating: #2e0f16;
+  --background-base-low: #1a090d; --background-base-lower: #0b0507; --background-base-lowest: #0b0507;
+  --chat-background-default: #1a090d; --channeltextarea-background: #2e0f16;
+}

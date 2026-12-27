@@ -1,0 +1,13 @@
+/**
+ * @name Mellow Pink
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #f4a6c0; --brand-360: #f4a6c0; --brand-experiment: #f4a6c0;
+  --text-normal: #fbe8ef; --header-primary: #ffffff;
+  --background-primary: #22161d; --background-secondary: #181014; --background-secondary-alt: #181014;
+  --background-tertiary: #181014; --background-floating: #33202b;
+  --background-base-low: #22161d; --background-base-lower: #181014; --background-base-lowest: #181014;
+  --chat-background-default: #22161d; --channeltextarea-background: #33202b;
+}

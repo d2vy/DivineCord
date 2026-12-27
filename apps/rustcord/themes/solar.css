@@ -1,0 +1,13 @@
+/**
+ * @name Solar
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffb300; --brand-360: #ffb300; --brand-experiment: #ffb300;
+  --text-normal: #fff3d1; --header-primary: #ffffff;
+  --background-primary: #201605; --background-secondary: #120c02; --background-secondary-alt: #120c02;
+  --background-tertiary: #120c02; --background-floating: #352509;
+  --background-base-low: #201605; --background-base-lower: #120c02; --background-base-lowest: #120c02;
+  --chat-background-default: #201605; --channeltextarea-background: #352509;
+}

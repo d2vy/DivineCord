@@ -1,0 +1,13 @@
+/**
+ * @name Gruvbox
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #fabd2f; --brand-360: #fabd2f; --brand-experiment: #fabd2f;
+  --text-normal: #ebdbb2; --header-primary: #ffffff;
+  --background-primary: #282828; --background-secondary: #1d2021; --background-secondary-alt: #1d2021;
+  --background-tertiary: #1d2021; --background-floating: #3c3836;
+  --background-base-low: #282828; --background-base-lower: #1d2021; --background-base-lowest: #1d2021;
+  --chat-background-default: #282828; --channeltextarea-background: #3c3836;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Giyu
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #3f88ff; --brand-360: #3f88ff; --brand-experiment: #3f88ff;
+  --text-normal: #e8f0ff; --header-primary: #ffffff;
+  --background-primary: #0a1630; --background-secondary: #050b1a; --background-secondary-alt: #050b1a;
+  --background-tertiary: #050b1a; --background-floating: #132a57;
+  --background-base-low: #0a1630; --background-base-lower: #050b1a; --background-base-lowest: #050b1a;
+  --chat-background-default: #0a1630; --channeltextarea-background: #132a57;
+}

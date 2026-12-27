@@ -1,0 +1,13 @@
+/**
+ * @name Ram
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff6fb5; --brand-360: #ff6fb5; --brand-experiment: #ff6fb5;
+  --text-normal: #ffeaf4; --header-primary: #ffffff;
+  --background-primary: #2b1220; --background-secondary: #1a0a12; --background-secondary-alt: #1a0a12;
+  --background-tertiary: #1a0a12; --background-floating: #451d34;
+  --background-base-low: #2b1220; --background-base-lower: #1a0a12; --background-base-lowest: #1a0a12;
+  --chat-background-default: #2b1220; --channeltextarea-background: #451d34;
+}

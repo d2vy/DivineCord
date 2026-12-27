@@ -1,0 +1,17 @@
+/**
+ * @name L Lawliet Death
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ecd582; --brand-360: #ecd582; --brand-experiment: #ecd582;
+  --text-normal: #f7f4ea; --header-primary: #ffffff;
+  --background-primary: #1c180ed8; --background-secondary: #110f08e0; --background-secondary-alt: #110f08e0;
+  --background-tertiary: #110f08ea; --background-floating: #2d2919f0;
+  --background-base-low: #1c180ed8; --background-base-lower: #110f08e0; --background-base-lowest: #110f08ea;
+  --chat-background-default: #1c180ec8; --channeltextarea-background: #2d2919e0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-051.jpg") !important;
+}

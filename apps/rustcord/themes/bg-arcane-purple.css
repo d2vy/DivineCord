@@ -1,0 +1,17 @@
+/**
+ * @name Arcane Purple
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #b210cc; --brand-360: #b210cc; --brand-experiment: #b210cc;
+  --text-normal: #f5eaf7; --header-primary: #ffffff;
+  --background-primary: #1a0e1cd8; --background-secondary: #100811e0; --background-secondary-alt: #100811e0;
+  --background-tertiary: #100811ea; --background-floating: #2b192df0;
+  --background-base-low: #1a0e1cd8; --background-base-lower: #100811e0; --background-base-lowest: #100811ea;
+  --chat-background-default: #1a0e1cc8; --channeltextarea-background: #2b192de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-004.jpg") !important;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Luffy
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff3b30; --brand-360: #ff3b30; --brand-experiment: #ff3b30;
+  --text-normal: #fff1d6; --header-primary: #ffffff;
+  --background-primary: #240d0d; --background-secondary: #160707; --background-secondary-alt: #160707;
+  --background-tertiary: #160707; --background-floating: #3a1414;
+  --background-base-low: #240d0d; --background-base-lower: #160707; --background-base-lowest: #160707;
+  --chat-background-default: #240d0d; --channeltextarea-background: #3a1414;
+}

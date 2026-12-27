@@ -1,0 +1,13 @@
+/**
+ * @name Arctic
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #8fd3ff; --brand-360: #8fd3ff; --brand-experiment: #8fd3ff;
+  --text-normal: #eef9ff; --header-primary: #ffffff;
+  --background-primary: #0d1f2b; --background-secondary: #07121a; --background-secondary-alt: #07121a;
+  --background-tertiary: #07121a; --background-floating: #163042;
+  --background-base-low: #0d1f2b; --background-base-lower: #07121a; --background-base-lowest: #07121a;
+  --chat-background-default: #0d1f2b; --channeltextarea-background: #163042;
+}

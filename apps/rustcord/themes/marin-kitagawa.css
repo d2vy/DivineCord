@@ -1,0 +1,13 @@
+/**
+ * @name Marin Kitagawa
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ffd84d; --brand-360: #ffd84d; --brand-experiment: #ffd84d;
+  --text-normal: #fff8e1; --header-primary: #ffffff;
+  --background-primary: #2a1f0a; --background-secondary: #1a1406; --background-secondary-alt: #1a1406;
+  --background-tertiary: #1a1406; --background-floating: #43320f;
+  --background-base-low: #2a1f0a; --background-base-lower: #1a1406; --background-base-lowest: #1a1406;
+  --chat-background-default: #2a1f0a; --channeltextarea-background: #43320f;
+}

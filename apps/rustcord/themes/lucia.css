@@ -1,0 +1,13 @@
+/**
+ * @name Lucia · GTA 6
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #ff4fa3; --brand-360: #ff4fa3; --brand-experiment: #ff4fa3;
+  --text-normal: #ffe9f6; --header-primary: #ffffff;
+  --background-primary: #2a1040; --background-secondary: #1a0b24; --background-secondary-alt: #1a0b24;
+  --background-tertiary: #1a0b24; --background-floating: #4a1a63;
+  --background-base-low: #2a1040; --background-base-lower: #1a0b24; --background-base-lowest: #1a0b24;
+  --chat-background-default: #2a1040; --channeltextarea-background: #4a1a63;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Violet Night
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #8b5cf6; --brand-360: #8b5cf6; --brand-experiment: #8b5cf6;
+  --text-normal: #efe9ff; --header-primary: #ffffff;
+  --background-primary: #160d28; --background-secondary: #0d0716; --background-secondary-alt: #0d0716;
+  --background-tertiary: #0d0716; --background-floating: #25174a;
+  --background-base-low: #160d28; --background-base-lower: #0d0716; --background-base-lowest: #0d0716;
+  --chat-background-default: #160d28; --channeltextarea-background: #25174a;
+}

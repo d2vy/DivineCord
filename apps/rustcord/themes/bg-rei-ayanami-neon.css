@@ -1,0 +1,17 @@
+/**
+ * @name Rei Ayanami Neon
+ * @author DivineCord
+ * @version 1.0.0
+ * @description A soft wallpaper, blurred so it is easy on the eyes.
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #7c9be2; --brand-360: #7c9be2; --brand-experiment: #7c9be2;
+  --text-normal: #eaeef7; --header-primary: #ffffff;
+  --background-primary: #0e121cd8; --background-secondary: #080a11e0; --background-secondary-alt: #080a11e0;
+  --background-tertiary: #080a11ea; --background-floating: #191f2df0;
+  --background-base-low: #0e121cd8; --background-base-lower: #080a11e0; --background-base-lowest: #080a11ea;
+  --chat-background-default: #0e121cc8; --channeltextarea-background: #191f2de0;
+}
+body {
+  background-image: url("https://divinecord.local/bg/wp-071.jpg") !important;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Catppuccin Mocha
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #cba6f7; --brand-360: #cba6f7; --brand-experiment: #cba6f7;
+  --text-normal: #cdd6f4; --header-primary: #ffffff;
+  --background-primary: #1e1e2e; --background-secondary: #11111b; --background-secondary-alt: #11111b;
+  --background-tertiary: #11111b; --background-floating: #313244;
+  --background-base-low: #1e1e2e; --background-base-lower: #11111b; --background-base-lowest: #11111b;
+  --chat-background-default: #1e1e2e; --channeltextarea-background: #313244;
+}

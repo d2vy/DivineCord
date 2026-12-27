@@ -1,0 +1,13 @@
+/**
+ * @name Material Ocean
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #82aaff; --brand-360: #82aaff; --brand-experiment: #82aaff;
+  --text-normal: #a6accd; --header-primary: #ffffff;
+  --background-primary: #0f111a; --background-secondary: #090b10; --background-secondary-alt: #090b10;
+  --background-tertiary: #090b10; --background-floating: #1a1c25;
+  --background-base-low: #0f111a; --background-base-lower: #090b10; --background-base-lowest: #090b10;
+  --chat-background-default: #0f111a; --channeltextarea-background: #1a1c25;
+}

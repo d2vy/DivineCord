@@ -1,0 +1,13 @@
+/**
+ * @name Terminal Green
+ * @author DivineCord
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --brand-500: #22ff66; --brand-360: #22ff66; --brand-experiment: #22ff66;
+  --text-normal: #c9ffd9; --header-primary: #ffffff;
+  --background-primary: #001305; --background-secondary: #000a02; --background-secondary-alt: #000a02;
+  --background-tertiary: #000a02; --background-floating: #00240a;
+  --background-base-low: #001305; --background-base-lower: #000a02; --background-base-lowest: #000a02;
+  --chat-background-default: #001305; --channeltextarea-background: #00240a;
+}
