@@ -68,6 +68,8 @@ DivineCord/
 
 ## License
 
+**License: PolyForm-Noncommercial-1.0.0.**
+
 DivineCord is based on RustCord by VRonGitHub, which is licensed under the **PolyForm Noncommercial License 1.0.0**.
 
 Different components and dependencies may have their own licenses and conditions.
