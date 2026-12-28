@@ -1,8 +1,8 @@
 # Builds and tests DivineCord on Windows on GitHub's machines, the way the
 # README's Quick Start builds it from source, so a change that breaks the
 # Windows build shows up on its pull request. It builds the installer too,
-# with build-installer.cmd and checks it installs without questions. Only the
-# ARM64 installer ships from here. The maintainer builds x64 locally.
+# with build-installer.cmd. Both x64 and ARM64 installers are tested and
+# published on official version tags.
 name: Windows build
 
 on:
@@ -112,12 +112,10 @@ jobs:
           'Removed again'
 
       - uses: actions/upload-artifact@v7
-        if: matrix.arch == 'arm64'
+        if: startsWith(github.ref, 'refs/tags/v')
         with:
-          name: rustcord-windows-arm64
-          path: |
-            dist/*-arm64.exe
-            dist/*-arm64.exe.sha256
+          name: rustcord-windows-${{ matrix.arch }}
+          path: dist/DivineCordSetup-*.exe
           if-no-files-found: error
 
       - name: Test
@@ -129,19 +127,43 @@ jobs:
 
   release:
     needs: build
-    if: ${{ !cancelled() && startsWith(github.ref, 'refs/tags/v') }}
+    if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+
       - uses: actions/download-artifact@v8
         with:
-          name: rustcord-windows-arm64
+          pattern: rustcord-windows-*
           path: dist
+          merge-multiple: true
 
-      - name: Attach to the draft release
+      - name: Sign both Windows installers for the updater
+        shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          TAG: ${{ github.ref_name }}
-        run: gh release upload "$TAG" dist/*-arm64.exe dist/*-arm64.exe.sha256 --clobber
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "$UPDATE_SIGNING_KEY" ]; then
+            echo "::error::UPDATE_SIGNING_KEY is missing"
+            exit 1
+          fi
+          trap 'rm -f key.txt' EXIT
+          python -m pip install cryptography
+          printf '%s\n' "$UPDATE_SIGNING_KEY" > key.txt
+          VERSION="${GITHUB_REF_NAME#v}"
+          test -f "dist/DivineCordSetup-${VERSION}.exe"
+          test -f "dist/DivineCordSetup-${VERSION}-arm64.exe"
+          python tools/sign-release.py "dist/DivineCordSetup-${VERSION}.exe" "$VERSION" key.txt
+          python tools/sign-release.py "dist/DivineCordSetup-${VERSION}-arm64.exe" "$VERSION" key.txt
+
+      - name: Publish both Windows architectures
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/DivineCordSetup-*.exe
+            dist/DivineCordSetup-*.exe.sha256
+            dist/DivineCordSetup-*.exe.sig
+          fail_on_unmatched_files: true
