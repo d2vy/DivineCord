@@ -898,7 +898,7 @@ mod tests {
                 assert!(urls.contains(&url.as_str()));
             }
         }
-        assert!(urls.contains(&"https://github.com/d2vy/DivineCord/releases/download/v0.4.48/RustCord-0.4.48-macos-universal.dmg"));
+        assert!(urls.contains(&"https://github.com/d2vy/DivineCord/releases/download/v0.4.48/DivineCord-0.4.48-macos-universal.dmg"));
         // (Not redirected: no tag, no release.)
         assert!(release_at("https://github.com/d2vy/DivineCord/releases/latest").is_none());
         assert!(release_at("https://example.com/releases/tag/v9").is_none());

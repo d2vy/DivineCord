@@ -163,7 +163,7 @@ mod tests {
         assert_eq!(program(r"C:\DivineCord\rustcord.exe --start-minimized").as_deref(), Some(Path::new(r"C:\DivineCord\rustcord.exe")));
         assert_eq!(program(r#""C:\DivineCord"#), None);
         assert_eq!(program(""), None);
-        assert!(same_file(Path::new(r"c:\users\a b\appdata\local\programs\rustcord\RUSTCORD.EXE"), exe));
-        assert!(!same_file(Path::new(r"C:\Users\A B\Downloads\rustcord.exe"), exe));
+        assert!(same_file(Path::new(r"c:\users\a b\appdata\local\programs\divinecord\rustcord.exe"), exe));
+             assert!(!same_file(Path::new(r"C:\Users\A B\Downloads\rustcord.exe"), exe));
     }
 }

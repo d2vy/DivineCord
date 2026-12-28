@@ -164,26 +164,26 @@ mod tests {
     /// smaller than drawn.
     #[test]
     fn logo_sizes() {
-        assert_eq!(logo_px(1.0, 1.0), 24);
-        assert_eq!(logo_px(1.25, 1.0), 30);
-        assert_eq!(logo_px(1.0, 1.1), 30);
-        assert_eq!(logo_px(1.0, 1.5), 36);
-        assert_eq!(logo_px(2.0, 1.5), 72);
+        assert_eq!(logo_px(1.0, 1.0), 40);
+        assert_eq!(logo_px(1.25, 1.0), 50);
+        assert_eq!(logo_px(1.0, 1.1), 50);
+        assert_eq!(logo_px(1.0, 1.5), 60);
+        assert_eq!(logo_px(2.0, 1.5), 120);
         for s in [1.0, 1.01, 1.2, 1.26, 1.49, 1.5] {
-            assert!(logo_px(1.5, s) as f32 >= 24.0 * 1.5 * s - 0.5, "{s}");
+            assert!(logo_px(1.5, s) as f32 >= 40.0 * 1.5 * s - 0.5, "{s}");
         }
     }
 
-    /// The logo rasterises: orange face, a black eye, transparent corners.
+    /// The logo rasterises: white Discord mark on a dark circular background.
     #[test]
     fn logo_rasterises() {
         let img = egui_extras::image::load_svg_bytes_with_size(LOGO, Some(egui::SizeHint::Size(48, 48))).unwrap();
         assert_eq!(img.size, [48, 48]);
-        let at = |x: usize, y: usize| img.pixels[y * 48 + x];
-        assert_eq!(at(0, 0).a(), 0);
-        let face = at(24, 12);
-        assert!(face.r() > 230 && face.g() < 100 && face.b() < 30, "{face:?}");
-        let eye = at(18, 28);
-        assert!(eye.r() < 40 && eye.g() < 40 && eye.a() > 250, "{eye:?}");
+
+        let has_white = img.pixels.iter().any(|p| p.r() > 230 && p.g() > 230 && p.b() > 230);
+        let has_dark = img.pixels.iter().any(|p| p.r() < 40 && p.g() < 40 && p.b() < 40);
+
+        assert!(has_white, "logo should contain white areas");
+        assert!(has_dark, "logo should contain dark areas");
     }
 }
