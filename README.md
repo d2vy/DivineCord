@@ -89,4 +89,5 @@ Discord is a trademark of Discord Inc.
 ---
 
 **Made with Rust by DivineLegendary.**
+
 **Built With Love ❤️.**
