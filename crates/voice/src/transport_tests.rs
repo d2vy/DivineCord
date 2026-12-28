@@ -277,6 +277,28 @@ async fn local_voice_exchange(guild: bool) {
         text(&mut ws, json!({"op":8,"d":{"heartbeat_interval":5000}})).await;
         text(&mut ws, json!({"op":9,"d":null})).await;
         resumed_rx.await.unwrap();
+
+        // A resumed voice socket must acknowledge its first heartbeat too.
+        timeout(Duration::from_secs(2), async {
+            loop {
+                match ws.next().await.unwrap().unwrap() {
+                    Message::Text(text_frame) => {
+                        let event: Value = serde_json::from_str(&text_frame).unwrap();
+                        if event["op"] == 3 {
+                            text(
+                                &mut ws,
+                                json!({"op":6,"d":{"t":event["d"]["t"]}}),
+                            )
+                            .await;
+                            break;
+                        }
+                    }
+                    _ => {}
+                }
+            }
+        })
+        .await
+        .expect("resumed voice heartbeat was not acknowledged");
         // A new encrypted frame after resume reuses the live MLS group, never its old nonce.
         let encrypted = bob.session.encrypt_opus(&encoded[..length]).unwrap();
         let mut header = header;
