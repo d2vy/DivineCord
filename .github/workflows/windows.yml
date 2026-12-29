@@ -153,7 +153,7 @@ jobs:
           trap 'rm -f key.txt' EXIT
           python -m pip install cryptography
           printf '%s\n' "$UPDATE_SIGNING_KEY" > key.txt
-          VERSION="${GITHUB_REF_NAME#v}"
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
           test -f "dist/DivineCordSetup-${VERSION}.exe"
           test -f "dist/DivineCordSetup-${VERSION}-arm64.exe"
           python tools/sign-release.py "dist/DivineCordSetup-${VERSION}.exe" "$VERSION" key.txt
